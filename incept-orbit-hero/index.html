@@ -92,6 +92,10 @@
     .live-line{white-space:normal;align-items:flex-start;text-align:left;width:max-content;max-width:calc(100vw - 40px);font-size:12.5px}
     .live-line .pulse{margin-top:5px}
   }
+  /* Keep the globe in the background so the headline and buttons lead. */
+  #orbit{filter:brightness(.5) saturate(.55)}
+  .pulse{animation:none;background:#8a8170;box-shadow:none}
+  .live-line.placed{opacity:.6}
   @media (prefers-reduced-motion: reduce){ .pulse{animation:none} }
 </style>
 </head>
@@ -143,7 +147,7 @@ const TLE_URL = 'data/satellites.txt';
   // Satellites start at their true positions right now, then play forward faster than
   // real time so the motion is visible. 1 = real time (barely moves); 60 = one low-orbit
   // orbit in about 95 seconds.
-  const SPEED = reduceMotion ? 1 : 60;
+  const SPEED = reduceMotion ? 1 : 20;     // slowed from 60x so the globe stays in the background
   const simStart = Date.now(), realStart = performance.now();
   const simNow = () => simStart + (performance.now() - realStart) * SPEED;
   document.getElementById('speedNote').textContent = SPEED === 1 ? 'in real time' : `sped up ${SPEED}x`;
