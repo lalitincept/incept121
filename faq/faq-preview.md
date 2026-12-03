@@ -82,7 +82,7 @@ Often, yes. Treat residency as one part of a risk-based privacy program, alongsi
 ## /training-and-enablement (new FAQ section)
 
 **Which certifications should our data and AI governance team consider?**
-Start with role-based learning: data literacy works best when data management ideas are broken down by persona, with clear outcomes for owners, stewards and consumers. For formal credentials, DAMA International's Certified Data Management Professional (CDMP) is widely recognized for data management, and the IAPP's Artificial Intelligence Governance Professional (AIGP) covers AI governance. Info-Tech Academy's Data & BI Certificate is another structured option, while hands-on program work builds the real skill.
+Start with role-based learning: data literacy works best when data management ideas are broken down by persona, with clear outcomes for owners, stewards and consumers. For formal credentials, DAMA International's Certified Data Management Professional (CDMP) is widely recognized for data management, and the IAPP's Artificial Intelligence Governance Professional (AIGP) covers AI governance. Hands-on program work is what builds the real skill.
 
 ## /managed-services (new FAQ section)
 
