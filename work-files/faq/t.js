@@ -1,0 +1,11 @@
+const {chromium}=require('playwright');
+(async()=>{const b=await chromium.launch({proxy:{server:process.env.HTTPS_PROXY}});
+const p=await b.newPage({viewport:{width:1440,height:900},ignoreHTTPSErrors:true});
+await p.goto('https://incepts-dapper-site-5ba81249d1268cc9a32.webflow.io/'+process.argv[2]+'?z='+Date.now(),{waitUntil:'networkidle',timeout:60000});
+const t=p.locator('.accordion-title',{hasText:process.argv[3]});
+await t.scrollIntoViewIfNeeded(); await p.waitForTimeout(800);
+const wrap=t.locator('xpath=following-sibling::div[1]');
+const h0=await wrap.evaluate(e=>e.offsetHeight); await t.click(); await p.waitForTimeout(1200);
+const h1=await wrap.evaluate(e=>e.offsetHeight);
+console.log(process.argv[2],'height before',h0,'after',h1);
+await p.screenshot({path:process.argv[4]}); await b.close()})();

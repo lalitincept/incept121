@@ -1,0 +1,63 @@
+<style>
+/* Data Governance page rebuild: shared styles for the custom sections. */
+.dg{font-family:'Funnel Sans',Arial,sans-serif;color:#f1efe6;-webkit-font-smoothing:antialiased}
+.dg *{box-sizing:border-box}
+.dg-wrap{max-width:1318px;margin:0 auto;padding:0 24px}
+.dg-sec{padding:104px 0;background:#15150f}
+.dg-sec.alt{background:#1b1a14}
+.dg-eb{font-family:'Geist Mono','Trebuchet MS',monospace;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#c9966a;margin:0 0 18px}
+.dg h1{font-size:clamp(40px,5vw,66px);line-height:1.04;font-weight:400;letter-spacing:-.02em;margin:0 0 24px;max-width:15ch}
+.dg h2{font-size:clamp(32px,3.6vw,48px);line-height:1.1;font-weight:400;letter-spacing:-.015em;margin:0 0 18px;max-width:22ch}
+.dg h3{font-size:22px;line-height:1.25;font-weight:500;margin:0 0 10px}
+.dg p{margin:0;color:#cfcabb;font-size:17px;line-height:1.55}
+.dg .lede{font-size:20px;max-width:58ch;color:#e2ddcf}
+.dg-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:52px;flex-wrap:wrap}
+.dg-head p{max-width:46ch}
+.dg-btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px}
+.dg-btn{display:inline-flex;align-items:center;justify-content:center;height:56px;padding:0 34px;border-radius:6px;font-family:'Geist Mono','Trebuchet MS',monospace;font-size:13px;font-weight:500;text-transform:uppercase;letter-spacing:.04em;text-decoration:none;background:#c9966a;color:#15150f;transition:filter .2s}
+.dg-btn:hover{filter:brightness(1.08)}
+.dg-btn.ghost{background:transparent;color:#f1efe6;border:1px solid rgba(241,239,230,.28)}
+.dg-btn.ghost:hover{border-color:#c9966a}
+.dg-grid{display:grid;gap:18px}
+.dg-g2{grid-template-columns:repeat(2,1fr)}.dg-g3{grid-template-columns:repeat(3,1fr)}.dg-g4{grid-template-columns:repeat(4,1fr)}
+.dg-card{background:#201f19;border:1px solid rgba(241,239,230,.09);border-radius:10px;padding:30px;display:flex;flex-direction:column;gap:10px}
+a.dg-card{text-decoration:none;color:inherit;transition:border-color .2s,transform .2s}
+a.dg-card:hover{border-color:#c9966a;transform:translateY(-2px)}
+.dg-card .more{margin-top:auto;padding-top:14px;font-family:'Geist Mono',monospace;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:#c9966a}
+.dg-num{font-family:'Geist Mono',monospace;font-size:13px;color:#c9966a}
+.dg-hero{padding:150px 0 96px;background:radial-gradient(900px 500px at 85% 20%,rgba(201,150,106,.14),transparent 60%),#15150f}
+.dg-hero-in{display:grid;grid-template-columns:1.25fr .85fr;gap:56px;align-items:center}
+.dg-flow{background:#201f19;border:1px solid rgba(241,239,230,.1);border-radius:12px;padding:28px}
+.dg-flow .dg-eb{margin-bottom:20px}
+.dg-step{display:flex;gap:16px;align-items:flex-start;padding:16px 0;border-top:1px solid rgba(241,239,230,.08)}
+.dg-step:first-of-type{border-top:0}
+.dg-dot{flex:none;width:30px;height:30px;border-radius:50%;background:#c9966a;color:#15150f;font-family:'Geist Mono',monospace;font-size:13px;display:grid;place-items:center}
+.dg-step b{display:block;font-weight:500;font-size:17px;margin-bottom:3px}
+.dg-step span{font-size:15px;color:#b9b2a1;line-height:1.45}
+.dg-proof{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:64px;border-top:1px solid rgba(241,239,230,.1)}
+.dg-proof div{padding:24px 24px 0 0}
+.dg-proof b{display:block;font-family:'Geist Mono',monospace;font-weight:400;font-size:30px;color:#f1efe6;margin-bottom:6px}
+.dg-proof span{font-size:15px;color:#b9b2a1}
+.dg-rules{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+.dg .dg-sub{margin:72px 0 26px;font-size:26px;font-weight:400}
+.dg-chips{display:flex;flex-wrap:wrap;gap:12px}
+.dg-chip{padding:14px 20px;border:1px solid rgba(241,239,230,.16);border-radius:999px;font-size:16px;color:#f1efe6;text-decoration:none;background:#201f19}
+a.dg-chip:hover{border-color:#c9966a}
+.dg .dg-clients{margin-top:44px;color:#b9b2a1;font-size:16px}
+.dg-clients strong{color:#f1efe6;font-weight:500}
+.dg-faq{max-width:900px}
+.dg-faq details{border-top:1px solid rgba(241,239,230,.12);padding:22px 0}
+.dg-faq details:last-child{border-bottom:1px solid rgba(241,239,230,.12)}
+.dg-faq summary{cursor:pointer;list-style:none;font-size:20px;display:flex;justify-content:space-between;gap:20px}
+.dg-faq summary::-webkit-details-marker{display:none}
+.dg-faq summary:after{content:'+';color:#c9966a;font-family:'Geist Mono',monospace;font-size:22px}
+.dg-faq details[open] summary:after{content:'–'}
+.dg-faq details p{margin-top:14px;max-width:72ch}
+.dg-faq a,.dg p a{color:#c9966a}
+.dg-cta{text-align:center;padding:110px 0;background:radial-gradient(700px 360px at 50% 0%,rgba(201,150,106,.16),transparent 70%),#1b1a14}
+.dg-cta h2{margin:0 auto 16px}.dg-cta .lede{margin:0 auto}.dg-cta .dg-btns{justify-content:center}
+/* Old hero background and spacing are not used by the rebuilt page. */
+.hero-3{min-height:0!important;padding:0!important;background:#15150f!important}
+@media (max-width:991px){.dg-hero-in{grid-template-columns:1fr}.dg-g4,.dg-rules{grid-template-columns:repeat(2,1fr)}.dg-g3{grid-template-columns:repeat(2,1fr)}.dg-proof{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.dg-sec{padding:72px 0}.dg-hero{padding:120px 0 64px}.dg-g2,.dg-g3,.dg-g4,.dg-rules,.dg-proof{grid-template-columns:1fr}.dg-card{padding:24px}.dg-btn{width:100%}}
+</style>

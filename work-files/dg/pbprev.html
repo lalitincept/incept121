@@ -1,0 +1,136 @@
+<html><head><link href="https://fonts.googleapis.com/css2?family=Funnel+Sans&family=Geist+Mono&display=swap" rel=stylesheet><style>
+/* Data Governance page rebuild: shared styles for the custom sections. */
+.dg{font-family:'Funnel Sans',Arial,sans-serif;color:#f1efe6;-webkit-font-smoothing:antialiased}
+.dg *{box-sizing:border-box}
+.dg-wrap{max-width:1318px;margin:0 auto;padding:0 24px}
+.dg-sec{padding:104px 0;background:#15150f}
+.dg-sec.alt{background:#1b1a14}
+.dg-eb{font-family:'Geist Mono','Trebuchet MS',monospace;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#c9966a;margin:0 0 18px}
+.dg h1{font-size:clamp(40px,5vw,66px);line-height:1.04;font-weight:400;letter-spacing:-.02em;margin:0 0 24px;max-width:15ch}
+.dg h2{font-size:clamp(32px,3.6vw,48px);line-height:1.1;font-weight:400;letter-spacing:-.015em;margin:0 0 18px;max-width:22ch}
+.dg h3{font-size:22px;line-height:1.25;font-weight:500;margin:0 0 10px}
+.dg p{margin:0;color:#cfcabb;font-size:17px;line-height:1.55}
+.dg .lede{font-size:20px;max-width:58ch;color:#e2ddcf}
+.dg-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:52px;flex-wrap:wrap}
+.dg-head p{max-width:46ch}
+.dg-btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px}
+.dg-btn{display:inline-flex;align-items:center;justify-content:center;height:56px;padding:0 34px;border-radius:6px;font-family:'Geist Mono','Trebuchet MS',monospace;font-size:13px;font-weight:500;text-transform:uppercase;letter-spacing:.04em;text-decoration:none;background:#c9966a;color:#15150f;transition:filter .2s}
+.dg-btn:hover{filter:brightness(1.08)}
+.dg-btn.ghost{background:transparent;color:#f1efe6;border:1px solid rgba(241,239,230,.28)}
+.dg-btn.ghost:hover{border-color:#c9966a}
+.dg-grid{display:grid;gap:18px}
+.dg-g2{grid-template-columns:repeat(2,1fr)}.dg-g3{grid-template-columns:repeat(3,1fr)}.dg-g4{grid-template-columns:repeat(4,1fr)}
+.dg-card{background:#201f19;border:1px solid rgba(241,239,230,.09);border-radius:10px;padding:30px;display:flex;flex-direction:column;gap:10px}
+a.dg-card{text-decoration:none;color:inherit;transition:border-color .2s,transform .2s}
+a.dg-card:hover{border-color:#c9966a;transform:translateY(-2px)}
+.dg-card .more{margin-top:auto;padding-top:14px;font-family:'Geist Mono',monospace;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:#c9966a}
+.dg-num{font-family:'Geist Mono',monospace;font-size:13px;color:#c9966a}
+.dg-hero{padding:150px 0 96px;background:radial-gradient(900px 500px at 85% 20%,rgba(201,150,106,.14),transparent 60%),#15150f}
+.dg-hero-in{display:grid;grid-template-columns:1.25fr .85fr;gap:56px;align-items:center}
+.dg-flow{background:#201f19;border:1px solid rgba(241,239,230,.1);border-radius:12px;padding:28px}
+.dg-flow .dg-eb{margin-bottom:20px}
+.dg-step{display:flex;gap:16px;align-items:flex-start;padding:16px 0;border-top:1px solid rgba(241,239,230,.08)}
+.dg-step:first-of-type{border-top:0}
+.dg-dot{flex:none;width:30px;height:30px;border-radius:50%;background:#c9966a;color:#15150f;font-family:'Geist Mono',monospace;font-size:13px;display:grid;place-items:center}
+.dg-step b{display:block;font-weight:500;font-size:17px;margin-bottom:3px}
+.dg-step span{font-size:15px;color:#b9b2a1;line-height:1.45}
+.dg-proof{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:64px;border-top:1px solid rgba(241,239,230,.1)}
+.dg-proof div{padding:24px 24px 0 0}
+.dg-proof b{display:block;font-family:'Geist Mono',monospace;font-weight:400;font-size:30px;color:#f1efe6;margin-bottom:6px}
+.dg-proof span{font-size:15px;color:#b9b2a1}
+.dg-rules{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+.dg .dg-sub{margin:72px 0 26px;font-size:26px;font-weight:400}
+.dg-chips{display:flex;flex-wrap:wrap;gap:12px}
+.dg-chip{padding:14px 20px;border:1px solid rgba(241,239,230,.16);border-radius:999px;font-size:16px;color:#f1efe6;text-decoration:none;background:#201f19}
+a.dg-chip:hover{border-color:#c9966a}
+.dg .dg-clients{margin-top:44px;color:#b9b2a1;font-size:16px}
+.dg-clients strong{color:#f1efe6;font-weight:500}
+.dg-faq{max-width:900px}
+.dg-faq details{border-top:1px solid rgba(241,239,230,.12);padding:22px 0}
+.dg-faq details:last-child{border-bottom:1px solid rgba(241,239,230,.12)}
+.dg-faq summary{cursor:pointer;list-style:none;font-size:20px;display:flex;justify-content:space-between;gap:20px}
+.dg-faq summary::-webkit-details-marker{display:none}
+.dg-faq summary:after{content:'+';color:#c9966a;font-family:'Geist Mono',monospace;font-size:22px}
+.dg-faq details[open] summary:after{content:'–'}
+.dg-faq details p{margin-top:14px;max-width:72ch}
+.dg-faq a,.dg p a{color:#c9966a}
+.dg-cta{text-align:center;padding:110px 0;background:radial-gradient(700px 360px at 50% 0%,rgba(201,150,106,.16),transparent 70%),#1b1a14}
+.dg-cta h2{margin:0 auto 16px}.dg-cta .lede{margin:0 auto}.dg-cta .dg-btns{justify-content:center}
+/* Old hero background and spacing are not used by the rebuilt page. */
+.hero-3{min-height:0!important;padding:0!important;background:#15150f!important}
+@media (max-width:991px){.dg-hero-in{grid-template-columns:1fr}.dg-g4,.dg-rules{grid-template-columns:repeat(2,1fr)}.dg-g3{grid-template-columns:repeat(2,1fr)}.dg-proof{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.dg-sec{padding:72px 0}.dg-hero{padding:120px 0 64px}.dg-g2,.dg-g3,.dg-g4,.dg-rules,.dg-proof{grid-template-columns:1fr}.dg-card{padding:24px}.dg-btn{width:100%}}
+.pb-loop{position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:0;padding-bottom:84px}
+.pb-loop:before{content:'';position:absolute;left:10%;right:10%;top:27px;height:2px;background:linear-gradient(90deg,#c9966a,rgba(201,150,106,.35))}
+.pb-node{position:relative;text-align:center;padding:0 10px}
+.pb-node i{display:grid;place-items:center;width:56px;height:56px;margin:0 auto 18px;border-radius:50%;background:#15150f;border:2px solid #c9966a;color:#c9966a;font:500 18px 'Geist Mono',monospace;font-style:normal;position:relative}
+.pb-node b{display:block;font-weight:500;font-size:18px;margin-bottom:6px}
+.pb-node span{font-size:15px;color:#b9b2a1}
+.pb-back{position:absolute;left:10%;right:10%;bottom:0;height:28px;border:2px dashed rgba(201,150,106,.45);border-top:0;border-radius:0 0 18px 18px;text-align:center;font:12px 'Geist Mono',monospace;text-transform:uppercase;letter-spacing:.05em;color:#c9966a;padding:0}
+.pb-back span{position:absolute;left:0;right:0;top:calc(100% + 10px)}
+.pb-two{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:40px}
+.pb-orgs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.pb-orgs figure{margin:0;background:#201f19;border:1px solid rgba(241,239,230,.09);border-radius:10px;padding:18px}
+.pb-orgs svg{width:100%;height:auto;display:block;margin-bottom:12px}
+.pb-orgs circle,.pb-orgs rect{fill:#2a2922;stroke:rgba(241,239,230,.35);stroke-width:1.5}
+.pb-orgs .t{fill:#c9966a;stroke:none}
+.pb-orgs .l path{fill:none;stroke:rgba(201,150,106,.6);stroke-width:1.5}
+.pb-orgs figcaption{font-size:14px;color:#b9b2a1;line-height:1.45}
+.pb-orgs figcaption b{display:block;color:#f1efe6;font-weight:500;font-size:16px;margin-bottom:4px}
+.pb-pyr{display:flex;flex-direction:column;align-items:center;gap:8px}
+.pb-pyr div{width:var(--w);background:#201f19;border:1px solid rgba(201,150,106,.35);border-radius:8px;padding:14px 16px;text-align:center}
+.pb-pyr div:first-child{background:#c9966a;border-color:#c9966a}
+.pb-pyr div:first-child b,.pb-pyr div:first-child span{color:#15150f}
+.pb-pyr b{display:block;font-weight:500;font-size:16px}
+.pb-pyr span{font-size:13px;color:#b9b2a1}
+.pb-wheel{display:grid;grid-template-columns:1fr 260px 1fr;gap:32px;align-items:center}
+.pb-col{display:flex;flex-direction:column;gap:22px;text-align:right}
+.pb-col.r{text-align:left}
+.pb-col p{font-size:15px;color:#b9b2a1;border-right:2px solid #c9966a;padding-right:16px}
+.pb-col.r p{border-right:0;border-left:2px solid #c9966a;padding:0 0 0 16px}
+.pb-col b{display:block;color:#f1efe6;font-weight:500;font-size:18px;margin-bottom:2px}
+.pb-hub{position:relative}
+.pb-hub svg{width:100%;display:block}
+.pb-hub .hx{fill:rgba(201,150,106,.08);stroke:#c9966a;stroke-width:1.5}
+.pb-hub .hx2{fill:#201f19;stroke:rgba(201,150,106,.5);stroke-width:1}
+.pb-hub span{position:absolute;inset:0;display:grid;place-items:center;text-align:center;font-size:17px;line-height:1.3}
+@media (max-width:991px){.pb-two{grid-template-columns:1fr}.pb-wheel{grid-template-columns:1fr 200px 1fr;gap:20px}}
+@media (max-width:640px){.pb-loop{grid-template-columns:1fr;gap:22px;padding:0}.pb-loop:before{left:27px;right:auto;top:10px;bottom:10px;width:2px;height:auto}.pb-node{display:grid;grid-template-columns:56px 1fr;column-gap:16px;text-align:left;padding:0}.pb-node i{grid-row:span 2;margin:0}.pb-back{position:static;height:auto;border:0;padding:0 0 0 72px;text-align:left}.pb-back span{position:static}.pb-orgs{grid-template-columns:1fr}.pb-orgs svg{max-width:160px}.pb-pyr div{width:100%}.pb-wheel{grid-template-columns:1fr}.pb-hub{max-width:200px;margin:0 auto;order:-1}.pb-col,.pb-col.r{text-align:left}.pb-col p{border-right:0;border-left:2px solid #c9966a;padding:0 0 0 16px}}
+</style>
+</head><body style="margin:0"><section class="dg dg-sec alt" id="playbook"><div class="dg-wrap">
+<div class="dg-head"><div><p class="dg-eb">Our governance playbook</p><h2>Built around decisions, not documents.</h2></div><p>Every program we build runs the same loop: start from a business question, decide, act, and repeat one domain at a time.</p></div>
+<div class="pb-loop">
+<div class="pb-node"><i>1</i><b>Start with the question</b><span>What must the data answer?</span></div>
+<div class="pb-node"><i>2</i><b>Make a real decision</b><span>No decision, no meeting.</span></div>
+<div class="pb-node"><i>3</i><b>Use what already exists</b><span>Your committees and budgets.</span></div>
+<div class="pb-node"><i>4</i><b>Turn it into action</b><span>Policy, catalog, rules, tasks.</span></div>
+<div class="pb-node"><i>5</i><b>Scale step by step</b><span>One domain, then the next.</span></div>
+<div class="pb-back"><span>Repeat for the next domain</span></div>
+</div>
+<div class="pb-two">
+<div>
+<h3 class="dg-sub">Pick the structure that fits</h3>
+<div class="pb-orgs">
+<figure><svg viewBox="0 0 120 90"><circle cx="60" cy="18" r="11" class="t"/><g class="l"><path d="M60 29v20M60 49H24v14M60 49v14M60 49h36v14"/></g><circle cx="24" cy="72" r="8"/><circle cx="60" cy="72" r="8"/><circle cx="96" cy="72" r="8"/></svg><figcaption><b>Centralized</b>One council decides. Good for getting started.</figcaption></figure>
+<figure><svg viewBox="0 0 120 90"><g class="l"><path d="M60 45L22 18M60 45L98 18M60 45L22 72M60 45L98 72"/></g><circle cx="60" cy="45" r="12" class="t"/><circle cx="22" cy="18" r="8"/><circle cx="98" cy="18" r="8"/><circle cx="22" cy="72" r="8"/><circle cx="98" cy="72" r="8"/></svg><figcaption><b>Federated</b>Domains decide. A small central team supports them.</figcaption></figure>
+<figure><svg viewBox="0 0 120 90"><rect x="14" y="10" width="92" height="22" rx="4"/><rect x="14" y="58" width="92" height="22" rx="4"/><circle cx="60" cy="45" r="9" class="t"/><g class="l"><path d="M60 32v4M60 54v4"/></g></svg><figcaption><b>Embedded</b>Decisions go through committees you already run.</figcaption></figure>
+</div>
+</div>
+<div>
+<h3 class="dg-sub">Who does what</h3>
+<div class="pb-pyr">
+<div style="--w:40%"><b>Executive sponsor</b><span>Funds it and backs hard calls</span></div>
+<div style="--w:60%"><b>Governance lead</b><span>Runs the process and decision log</span></div>
+<div style="--w:80%"><b>Data owners</b><span>Accountable for a data domain</span></div>
+<div style="--w:100%"><b>Data stewards</b><span>Handle definitions and quality day to day</span></div>
+</div>
+</div>
+</div>
+<h3 class="dg-sub">How we know it is working</h3>
+<div class="pb-wheel">
+<div class="pb-col"><p><b>Clarity</b>Rules and roles are easy to find</p><p><b>Adoption</b>Teams use it every day</p><p><b>Integrity</b>Applied the same way everywhere</p></div>
+<div class="pb-hub"><svg viewBox="0 0 200 200"><polygon points="100,20 169,60 169,140 100,180 31,140 31,60" class="hx"/><polygon points="100,48 145,74 145,126 100,152 55,126 55,74" class="hx2"/></svg><span>Working<br>governance</span></div>
+<div class="pb-col r"><p><b>Risk and compliance</b>Issues caught before an audit</p><p><b>Agility</b>Keeps up with new platforms and AI</p><p><b>Measurable value</b>Cost and return are tracked</p></div>
+</div>
+</div></section>
+</body></html>

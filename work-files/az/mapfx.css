@@ -1,0 +1,10 @@
+.az-map svg{width:100%;max-width:380px;display:block;margin-left:auto;overflow:visible}
+.az-outline{fill:none;stroke:#c9966a;stroke-width:1.6;stroke-linejoin:round;stroke-dasharray:1000;stroke-dashoffset:1000;animation:azdraw 2.6s cubic-bezier(.65,0,.35,1) .2s forwards}
+.az-counties{fill:none;stroke:rgba(201,150,106,.38);stroke-width:.8;stroke-dasharray:1000;stroke-dashoffset:1000;animation:azdraw 2.4s ease-out 1.6s forwards}
+.az-fill{opacity:0;animation:azfade 1.4s ease 1.4s forwards}
+.az-glint{fill:none;stroke:#f1d9bf;stroke-width:2.2;stroke-linecap:round;stroke-dasharray:60 940;opacity:0;filter:drop-shadow(0 0 6px rgba(201,150,106,.8));animation:azfade 1s ease 3s forwards,azglide 10s linear 3s infinite}
+.az-label{fill:#e7c9a6;font:500 12px 'Geist Mono',monospace;letter-spacing:.45em;opacity:0;animation:azfade 1s ease 2.8s forwards}
+@keyframes azdraw{to{stroke-dashoffset:0}}
+@keyframes azfade{to{opacity:1}}
+@keyframes azglide{to{stroke-dashoffset:-1000}}
+@media (prefers-reduced-motion:reduce){.az-map *{animation:none!important;opacity:1!important;stroke-dashoffset:0!important}.az-glint{display:none}}

@@ -1,0 +1,6 @@
+.az .az-kicker{margin-bottom:20px}
+.az .az-h1{font-size:clamp(40px,5.2vw,70px);line-height:1.04;max-width:15ch;margin-bottom:24px}
+.az-badges img{height:76px!important}
+.az-badges span{display:flex;flex-direction:column;gap:2px;font-size:15px;color:#b9b2a1}
+.az-badges span b{color:#f1efe6;font-weight:500;font-size:16px}
+@media (max-width:640px){.az .az-kicker{font-size:11px;letter-spacing:.04em}.az .az-h1{font-size:40px}.az-hero{padding:56px 0 56px!important}.az-badges img{height:64px!important}}

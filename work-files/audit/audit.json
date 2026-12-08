@@ -1,0 +1,940 @@
+[
+ {
+  "path": "/",
+  "title": "Data Governance Consulting & Implementation | Incept",
+  "h1": "We Build Trust in Data",
+  "words": 1744,
+  "height": 14839,
+  "sections": 18,
+  "placeholders": [
+   "[OUR WHY]",
+   "[HOW WE MAKE IT WORK]",
+   "[WHY INCEPT]",
+   "[THE PROOF]",
+   "[WHAT WE BUILD]"
+  ],
+  "emdash": 0,
+  "nums": [
+   "195+\nProfessional"
+  ],
+  "templateBits": [],
+  "brokenImgs": 0,
+  "noAlt": 50,
+  "hasDgCustom": false,
+  "desc": "195 Informatica certifications. 70+ specialists. First to deploy CDGC & CDMP in North America. Full-stack IDMC implementation from strategy to production."
+ },
+ {
+  "path": "/our-services",
+  "title": "Data Management & Governance Services | Incept",
+  "h1": "Connect to Data.\nPrevent Disruption.",
+  "words": 480,
+  "height": 8397,
+  "sections": 9,
+  "placeholders": [
+   "[LIFECYCLE SOLUTIONS]",
+   "[OUR PROCESS]",
+   "[CUSTOMER REVIEWS]",
+   "[OUR PURPOSE]",
+   "[OUR PURPOSE]"
+  ],
+  "emdash": 2,
+  "nums": [],
+  "templateBits": [
+   "Lifecycle"
+  ],
+  "brokenImgs": 0,
+  "noAlt": 23,
+  "hasDgCustom": false,
+  "desc": "Data governance, data quality, MDM, metadata and AI engineering services from a 70+ specialist team. Informatica Platinum Partner and GSA Schedule holder."
+ },
+ {
+  "path": "/our-process",
+  "title": "Our Data Governance Delivery Process | Incept",
+  "h1": "Consulting for Logistics and Infrastructure.",
+  "words": 641,
+  "height": 11101,
+  "sections": 8,
+  "placeholders": [
+   "[WHAT WE DO]",
+   "[OUR PURPOSE]",
+   "[THE LIFECYCLE SOLUTION]"
+  ],
+  "emdash": 4,
+  "nums": [],
+  "templateBits": [
+   "Lifecycle"
+  ],
+  "brokenImgs": 0,
+  "noAlt": 24,
+  "hasDgCustom": false,
+  "desc": "How Incept delivers governance programs: discovery and assessment, framework design, platform implementation, adoption and change, continuous optimization."
+ },
+ {
+  "path": "/industries",
+  "title": "Industries We Serve: Data Governance by Sector | Incept",
+  "h1": "Solve Bottlenecks.\nUnlock Growth.",
+  "words": 384,
+  "height": 7677,
+  "sections": 9,
+  "placeholders": [
+   "[LIFECYCLE SOLUTIONS]",
+   "[APPLIED EFFICIENCY]",
+   "[OUR PURPOSE]",
+   "[OUR PURPOSE]",
+   "[OUR BLOG]"
+  ],
+  "emdash": 2,
+  "nums": [],
+  "templateBits": [
+   "Lifecycle"
+  ],
+  "brokenImgs": 0,
+  "noAlt": 31,
+  "hasDgCustom": false,
+  "desc": "Data governance and data quality programs for healthcare, financial services, manufacturing, retail and CPG, energy, and federal and SLED government."
+ },
+ {
+  "path": "/customers",
+  "title": "Data Governance Case Studies & Client Results | Incept",
+  "h1": "Customer Success in Motion",
+  "words": 768,
+  "height": 7606,
+  "sections": 7,
+  "placeholders": [
+   "[CASE STUDIES]",
+   "[PERFORMANCE]",
+   "[START WITH INCEPT]"
+  ],
+  "emdash": 3,
+  "nums": [
+   "510+\nGovernance",
+   "over 190 governance",
+   "179+\nGovernance"
+  ],
+  "templateBits": [
+   "Lifecycle"
+  ],
+  "brokenImgs": 0,
+  "noAlt": 4,
+  "hasDgCustom": false,
+  "desc": "Thirteen client case studies across pharma, biotech, CPG, insurance, government and education, with measured data governance and data quality outcomes."
+ },
+ {
+  "path": "/about-us",
+  "title": "About Incept Data Solutions | Data Governance Experts",
+  "h1": "Built for Teams. Backed by Data.\nDriven by Impact.",
+  "words": 478,
+  "height": 6428,
+  "sections": 8,
+  "placeholders": [
+   "[ABOUT US]",
+   "[OUR PURPOSE]",
+   "[OUR PURPOSE]",
+   "[APPLIED EFFICIENCY]",
+   "[CONTACT US]"
+  ],
+  "emdash": 0,
+  "nums": [],
+  "templateBits": [],
+  "brokenImgs": 0,
+  "noAlt": 6,
+  "hasDgCustom": false,
+  "desc": "Incept is a minority-certified (NMSDC MBE) data governance consultancy in McLean, VA. Informatica Platinum Delivery Partner and GSA Schedule holder since 2014."
+ },
+ {
+  "path": "/blog",
+  "title": "Data Governance Insights & Resources | Incept",
+  "h1": "News & Industry Insight",
+  "words": 1599,
+  "height": 7203,
+  "sections": 5,
+  "placeholders": [
+   "[OUR JOURNAL]",
+   "[START WITH INCEPT]"
+  ],
+  "emdash": 0,
+  "nums": [],
+  "templateBits": [],
+  "brokenImgs": 0,
+  "noAlt": 8,
+  "hasDgCustom": false,
+  "desc": "Practical guidance on data governance, data quality, MDM and metadata management, written by Incept's delivery teams from live enterprise programs."
+ },
+ {
+  "path": "/contact-us",
+  "error": "TimeoutError: page.goto: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://www.ince"
+ },
+ {
+  "path": "/data-governance",
+  "title": "Data Governance Services & Framework Design | Incept",
+  "h1": "Data governance that makes decisions, not documents.",
+  "words": 1027,
+  "height": 9079,
+  "sections": 11,
+  "placeholders": [
+   "[THE AGENTS]"
+  ],
+  "emdash": 0,
+  "nums": [],
+  "templateBits": [],
+  "brokenImgs": 0,
+  "noAlt": 0,
+  "hasDgCustom": true,
+  "desc": "Enterprise governance frameworks, policies and platform implementation. First to deploy Informatica CDGC and CDMP in North America. 70+ certified specialists."
+ },
+ {
+  "path": "/data-quality",
+  "title": "Data Quality Services & DQ Automation | Incept",
+  "h1": "Accuracy Matters. Quality Delivers.",
+  "words": 909,
+  "height": 7424,
+  "sections": 7,
+  "placeholders": [
+   "[THE AGENTS]"
+  ],
+  "emdash": 4,
+  "nums": [],
+  "templateBits": [],
+  "brokenImgs": 0,
+  "noAlt": 5,
+  "hasDgCustom": false,
+  "desc": "Data quality frameworks, profiling, automated monitoring and remediation. AI-powered DQ agents for Databricks and Snowflake, delivered on Informatica CDQ."
+ },
+ {
+  "path": "/data-privacy-and-compliance",
+  "title": "Data Privacy & Compliance Services (GDPR, HIPAA) | Incept",
+  "h1": "Compliance Without Compromise",
+  "words": 855,
+  "height": 7428,
+  "sections": 7,
+  "placeholders": [
+   "[THE AGENTS]"
+  ],
+  "emdash": 4,
+  "nums": [],
+  "templateBits": [],
+  "brokenImgs": 0,
+  "noAlt": 5,
+  "hasDgCustom": false,
+  "desc": "GDPR, HIPAA and CCPA privacy programs with audit trails, data classification and consent management, built to run inside your existing governance stack."
+ },
+ {
+  "path": "/metadata-management",
+  "title": "Metadata Management & Data Lineage Services | Incept",
+  "h1": "Metadata Organized. Context Delivered. Value Realized.",
+  "words": 821,
+  "height": 7261,
+  "sections": 7,
+  "placeholders": [
+   "[THE AGENTS]"
+  ],
+  "emdash": 4,
+  "nums": [],
+  "templateBits": [],
+  "brokenImgs": 0,
+  "noAlt": 5,
+  "hasDgCustom": false,
+  "desc": "Business glossary, technical and end-to-end lineage, and stewardship workflows on Collibra, Alation, Informatica CDGC and Databricks Unity Catalog."
+ },
+ {
+  "path": "/master-data-management-mdm",
+  "title": "Master Data Management (MDM) Services | Incept",
+  "h1": "From Disparate Systems to Harmonized Master Data.",
+  "words": 799,
+  "height": 7130,
+  "sections": 7,
+  "placeholders": [
+   "[THE AGENTS]"
+  ],
+  "emdash": 4,
+  "nums": [],
+  "templateBits": [],
+  "brokenImgs": 0,
+  "noAlt": 5,
+  "hasDgCustom": false,
+  "desc": "Customer, product and supplier MDM implementation: match and merge design, survivorship rules and domain-aligned governance on Informatica MDM and Reltio."
+ },
+ {
+  "path": "/ai-and-data-engineering",
+  "title": "AI & Data Engineering Services | Incept",
+  "h1": "Where Data Flows, Intelligence Grows.",
+  "words": 690,
+  "height": 5934,
+  "sections": 6,
+  "placeholders": [],
+  "emdash": 4,
+  "nums": [],
+  "templateBits": [],
+  "brokenImgs": 0,
+  "noAlt": 5,
+  "hasDgCustom": false,
+  "desc": "Cloud data platform engineering, pipeline development, predictive analytics and governed LLM applications on Databricks, Snowflake, AWS, Azure and GCP."
+ },
+ {
+  "path": "/data-marketplace",
+  "title": "Data Marketplace Design & Governance | Incept",
+  "h1": "The Marketplace for Trusted, Ready-to-Use Data.",
+  "words": 784,
+  "height": 6926,
+  "sections": 7,
+  "placeholders": [
+   "[THE AGENTS]"
+  ],
+  "emdash": 4,
+  "nums": [],
+  "templateBits": [],
+  "brokenImgs": 0,
+  "noAlt": 5,
+  "hasDgCustom": false,
+  "desc": "Governed data marketplaces with self-service discovery, access control, request workflows and consumption management on Informatica CDMP and Unity Catalog."
+ },
+ {
+  "path": "/data-architecture-integration",
+  "title": "Data Architecture & Integration Services | Incept",
+  "h1": "Weaving Structure Into Data Chaos",
+  "words": 867,
+  "height": 7396,
+  "sections": 7,
+  "placeholders": [
+   "[THE AGENTS]"
+  ],
+  "emdash": 5,
+  "nums": [],
+  "templateBits": [],
+  "brokenImgs": 0,
+  "noAlt": 5,
+  "hasDgCustom": false,
+  "desc": "Cloud, hybrid and real-time data architecture design and integration. Scalable pipelines with governance, lineage and data quality built in from day one."
+ },
+ {
+  "path": "/esg-and-sustainability-data",
+  "title": "ESG & Sustainability Data Management | Incept",
+  "h1": "Where Sustainability Meets Strategy",
+  "words": 684,
+  "height": 5925,
+  "sections": 6,
+  "placeholders": [],
+  "emdash": 5,
+  "nums": [],
+  "templateBits": [],
+  "brokenImgs": 0,
+  "noAlt": 5,
+  "hasDgCustom": false,
+  "desc": "ESG data collection, lineage and assurance-ready reporting aligned to CSRD, ISSB and the GHG Protocol. Governed, auditable and defensible under assurance."
+ },
+ {
+  "path": "/managed-services",
+  "title": "Managed Data Governance Services & Support | Incept",
+  "h1": "Managed Services Excellence",
+  "words": 680,
+  "height": 5919,
+  "sections": 6,
+  "placeholders": [],
+  "emdash": 5,
+  "nums": [],
+  "templateBits": [],
+  "brokenImgs": 0,
+  "noAlt": 5,
+  "hasDgCustom": false,
+  "desc": "SLA-backed managed services for data governance platforms: monitoring, ongoing optimization, incident response and continuous improvement by certified staff."
+ },
+ {
+  "path": "/staff-augmentation",
+  "title": "Data & Analytics Staff Augmentation | Incept",
+  "h1": "Staff Augmentation Solutions",
+  "words": 685,
+  "height": 5939,
+  "sections": 6,
+  "placeholders": [],
+  "emdash": 4,
+  "nums": [],
+  "templateBits": [],
+  "brokenImgs": 0,
+  "noAlt": 5,
+  "hasDgCustom": false,
+  "desc": "Onsite and remote data governance, data quality and engineering consultants. Pre-vetted certified specialists deployable in weeks rather than quarters."
+ },
+ {
+  "path": "/training-and-enablement",
+  "title": "Data Literacy Training & Enablement Programs | Incept",
+  "h1": "Training & Enablement Programs",
+  "words": 681,
+  "height": 5931,
+  "sections": 6,
+  "placeholders": [],
+  "emdash": 3,
+  "nums": [],
+  "templateBits": [],
+  "brokenImgs": 0,
+  "noAlt": 5,
+  "hasDgCustom": false,
+  "desc": "Platform training and data literacy programs that build lasting capability in your existing teams. Role-based curricula on Informatica, Collibra and Alation."
+ },
+ {
+  "path": "/partners",
+  "title": "Data Platform Partners: Informatica, Databricks | Incept",
+  "h1": "Why Partner\nwith Incept?",
+  "words": 635,
+  "height": 5865,
+  "sections": 4,
+  "placeholders": [
+   "[INCEPT SOLUTIONS]",
+   "[OUR PURPOSE]",
+   "[OUR PURPOSE]"
+  ],
+  "emdash": 0,
+  "nums": [],
+  "templateBits": [],
+  "brokenImgs": 0,
+  "noAlt": 12,
+  "hasDgCustom": false,
+  "desc": "Informatica Platinum Delivery Partner. Databricks, Snowflake, Salesforce and Claude partnerships, plus Collibra, Alation, AWS, Azure and GCP experience."
+ },
+ {
+  "path": "/data-strategy-consulting",
+  "title": "Data Strategy Consulting for Enterprises | Incept",
+  "h1": "Turn Data into a\nStrategic Advantage",
+  "words": 1378,
+  "height": 13518,
+  "sections": 13,
+  "placeholders": [
+   "[DATA STRATEGY]",
+   "[OUR METHODOLOGY]",
+   "[THE STRATEGIC IMPERATIVE]",
+   "[OUR APPROACH]",
+   "[THE OPPORTUNITY]"
+  ],
+  "emdash": 0,
+  "nums": [],
+  "templateBits": [],
+  "brokenImgs": 0,
+  "noAlt": 15,
+  "hasDgCustom": false,
+  "desc": "Transform data into strategic advantage with expert consulting. Data governance, Architecture Design, Analytics Readiness, and AI Enablement Services."
+ },
+ {
+  "path": "/manufacturing",
+  "title": "Manufacturing Data Governance & MDM | Incept",
+  "h1": "Unlock Manufacturing Excellence Through Trusted Data",
+  "words": 614,
+  "height": 9253,
+  "sections": 10,
+  "placeholders": [
+   "[OUR PROCESS]",
+   "[OUR PURPOSE]",
+   "[CUSTOMER REVIEWS]",
+   "[OUR PURPOSE]",
+   "[PERFORMANCE]"
+  ],
+  "emdash": 1,
+  "nums": [],
+  "templateBits": [],
+  "brokenImgs": 0,
+  "noAlt": 14,
+  "hasDgCustom": false,
+  "desc": "Production and supply chain data quality, supplier MDM, and regulatory compliance data for global manufacturers. Governed, traceable and analytics-ready."
+ },
+ {
+  "path": "/government",
+  "title": "Government Data Management | GSA Schedule Holder",
+  "h1": "Data Management Experts for Federal, State & Local Government",
+  "words": 1749,
+  "height": 14058,
+  "sections": 13,
+  "placeholders": [
+   "[OUR CERTIFICATIONS]",
+   "[PAST PERFORMANCE]",
+   "[TESTIMONIAL]",
+   "[TRUSTED ACROSS FEDERAL AGENCIES]",
+   "[WHAT WE DO FOR GOVERNMENT]"
+  ],
+  "emdash": 1,
+  "nums": [
+   "195\nInformatica"
+  ],
+  "templateBits": [
+   "Lifecycle"
+  ],
+  "brokenImgs": 0,
+  "noAlt": 30,
+  "hasDgCustom": false,
+  "desc": "GSA Schedule 47QTCA25D008H. NMSDC MBE certified. Data governance, data management and IT staffing for federal, state and local agencies."
+ },
+ {
+  "path": "/financial-services",
+  "title": "Data Governance for Financial Services | Incept",
+  "h1": "Empowering Financial Institutions Through Trusted, Compliant Data",
+  "words": 596,
+  "height": 9021,
+  "sections": 10,
+  "placeholders": [
+   "[OUR PROCESS]",
+   "[OUR PURPOSE]",
+   "[CUSTOMER REVIEWS]",
+   "[OUR PURPOSE]",
+   "[PERFORMANCE]"
+  ],
+  "emdash": 2,
+  "nums": [],
+  "templateBits": [],
+  "brokenImgs": 0,
+  "noAlt": 14,
+  "hasDgCustom": false,
+  "desc": "Client and account data quality, regulatory data management, risk and fraud data, and AI readiness for banks, insurers and asset managers."
+ },
+ {
+  "path": "/retail-and-cpg",
+  "title": "Retail & CPG Data Governance Solutions | Incept",
+  "h1": "Transform Retail with Trusted Data. Drive Measurable Impact.",
+  "words": 619,
+  "height": 9013,
+  "sections": 10,
+  "placeholders": [
+   "[OUR PROCESS]",
+   "[OUR PURPOSE]",
+   "[CUSTOMER REVIEWS]",
+   "[OUR PURPOSE]",
+   "[PERFORMANCE]"
+  ],
+  "emdash": 0,
+  "nums": [],
+  "templateBits": [],
+  "brokenImgs": 0,
+  "noAlt": 14,
+  "hasDgCustom": false,
+  "desc": "Unified customer, product and channel data for retail and CPG. Omnichannel data quality, product MDM and analytics readiness down to shelf level."
+ },
+ {
+  "path": "/energy",
+  "title": "Energy & Utilities Data Governance | Incept",
+  "h1": "Transform Energy with Trusted Data. Drive Sustainable Impact.",
+  "words": 613,
+  "height": 8985,
+  "sections": 10,
+  "placeholders": [
+   "[OUR PROCESS]",
+   "[OUR PURPOSE]",
+   "[CUSTOMER REVIEWS]",
+   "[OUR PURPOSE]",
+   "[PERFORMANCE]"
+  ],
+  "emdash": 0,
+  "nums": [],
+  "templateBits": [],
+  "brokenImgs": 0,
+  "noAlt": 14,
+  "hasDgCustom": false,
+  "desc": "Grid, asset and renewable integration data management for energy and utilities. Governed, auditable and ready for regulatory and emissions reporting."
+ },
+ {
+  "path": "/training-and-hiring",
+  "title": "Entry-Level Data Talent Pipeline & Training | Incept",
+  "h1": "Next-Generation\nData Workforce Development",
+  "words": 571,
+  "height": 7079,
+  "sections": 9,
+  "placeholders": [
+   "[PROBLEM STATEMENT]",
+   "placeholder",
+   "[THE SOLUTION]",
+   "[TRAINING]",
+   "[START WITH INCEPT]"
+  ],
+  "emdash": 0,
+  "nums": [],
+  "templateBits": [],
+  "brokenImgs": 0,
+  "noAlt": 6,
+  "hasDgCustom": false,
+  "desc": "Train and hire job-ready data professionals. Customized learning paths, real-world project simulation and cultural fit assessment for early-career hires."
+ },
+ {
+  "path": "/career",
+  "title": "Careers at Incept Data Solutions | Data Jobs",
+  "h1": "Join Us & Discover\nThe Incept Difference",
+  "words": 652,
+  "height": 7720,
+  "sections": 10,
+  "placeholders": [
+   "[JOIN THE TEAM]",
+   "[INCEPT SOLUTIONS]",
+   "[INCEPT SOLUTIONS]",
+   "[LEADERSHIP THAT INSPIRES]",
+   "[START WITH INCEPT]"
+  ],
+  "emdash": 0,
+  "nums": [],
+  "templateBits": [],
+  "brokenImgs": 0,
+  "noAlt": 14,
+  "hasDgCustom": false,
+  "desc": "Join a 70+ specialist data governance team. Open roles in business analysis, software engineering and cyber defense. Training academy and clear growth paths."
+ },
+ {
+  "path": "/ai-governance",
+  "title": "AI Governance Frameworks & Responsible AI | Incept",
+  "h1": "Responsible AI. Real Business Impact.",
+  "words": 574,
+  "height": 5978,
+  "sections": 6,
+  "placeholders": [
+   "[OUR PROCESS]",
+   "[THE AGENTS]",
+   "[START WITH INCEPT]"
+  ],
+  "emdash": 0,
+  "nums": [],
+  "templateBits": [],
+  "brokenImgs": 0,
+  "noAlt": 9,
+  "hasDgCustom": false,
+  "desc": "AI governance frameworks, model risk management and AI readiness assessments, integrated with your existing data governance program rather than bolted on."
+ },
+ {
+  "path": "/partners/informatica",
+  "title": "Informatica Platinum Partner & IDMC Implementation | Incept",
+  "h1": "Powering Enterprise Data Transformation with Informatica",
+  "words": 630,
+  "height": 8856,
+  "sections": 10,
+  "placeholders": [
+   "[HIGHLIGHTS]",
+   "[INFORMATICA SOLUTIONS]",
+   "[INCEPT ACCELERATORS]",
+   "[WHY CHOOSE INCEPT FOR INFORMATICA]",
+   "[CERTIFIED EXPERTS]"
+  ],
+  "emdash": 0,
+  "nums": [
+   "175+\nInformatica"
+  ],
+  "templateBits": [],
+  "brokenImgs": 0,
+  "noAlt": 15,
+  "hasDgCustom": false,
+  "desc": "Trusted Informatica Platinum Delivery Partner. Expert CDGC, CDI, CDQ, MDM implementations. Accelerate digital transformation with certified specialists."
+ },
+ {
+  "path": "/healthcare",
+  "title": "Healthcare Data Governance & Interoperability | Incept",
+  "h1": "Transform Healthcare with Trusted Data. Drive Measurable Impact.\n",
+  "words": 605,
+  "height": 9125,
+  "sections": 10,
+  "placeholders": [
+   "[OUR PROCESS]",
+   "[OUR PURPOSE]",
+   "[CUSTOMER REVIEWS]",
+   "[OUR PURPOSE]",
+   "[PERFORMANCE]"
+  ],
+  "emdash": 1,
+  "nums": [],
+  "templateBits": [],
+  "brokenImgs": 0,
+  "noAlt": 14,
+  "hasDgCustom": false,
+  "desc": "Data governance, interoperability and HIPAA compliance for health systems, payers and life sciences, with enterprise data quality built into the program."
+ },
+ {
+  "path": "/lp/informatica",
+  "error": "TimeoutError: page.goto: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://www.ince"
+ },
+ {
+  "path": "/lp/about-incept",
+  "title": "About Incept Data Solutions | Data Governance",
+  "h1": "Operational data governance for the enterprise.",
+  "words": 961,
+  "height": 10050,
+  "sections": 11,
+  "placeholders": [
+   "[OUR CAPABILITIES]",
+   "[TOOL SELECTION]",
+   "[MEASURABLE ADOPTION AT SCALE]",
+   "[TESTIMONIAL]",
+   "[WHY CHOOSE INCEPT]"
+  ],
+  "emdash": 0,
+  "nums": [],
+  "templateBits": [],
+  "brokenImgs": 0,
+  "noAlt": 64,
+  "hasDgCustom": false,
+  "desc": "100% data focused. Weeks not quarters. Regulated industries. Outcomes not theory. Built-in accelerators. Why enterprises choose Incept for governance."
+ },
+ {
+  "path": "/government/data-management",
+  "title": "Federal & SLED Data Governance Services | Incept",
+  "h1": "Trusted Data Governance, Built for Government.",
+  "words": 1274,
+  "height": 10460,
+  "sections": 10,
+  "placeholders": [
+   "[SERVICES]",
+   "[WHY INCEPT]",
+   "[OUR APPROACH]",
+   "[PAST PERFORMANCE]",
+   "[PERFORMANCE]"
+  ],
+  "emdash": 0,
+  "nums": [
+   "195\nInformatica"
+  ],
+  "templateBits": [
+   "Lifecycle"
+  ],
+  "brokenImgs": 0,
+  "noAlt": 19,
+  "hasDgCustom": false,
+  "desc": "Data governance, cataloging and data quality for federal, state and local agencies. GSA Schedule holder, NMSDC MBE certified, platform-agnostic delivery."
+ },
+ {
+  "path": "/government/government-staffing",
+  "title": "Government IT Staffing | GSA & NMSDC MBE | Incept",
+  "h1": "The Talent Behind the Mission.",
+  "words": 1761,
+  "height": 13481,
+  "sections": 11,
+  "placeholders": [
+   "[SERVICES]",
+   "[WHY INCEPT]",
+   "[PAST PERFORMANCE]",
+   "[TRUSTED ACROSS FEDERAL AGENCIES]",
+   "[TESTIMONIAL]"
+  ],
+  "emdash": 1,
+  "nums": [],
+  "templateBits": [],
+  "brokenImgs": 0,
+  "noAlt": 37,
+  "hasDgCustom": false,
+  "desc": "Cleared and specialized IT professionals placed across federal programs. GSA Schedule holder, NMSDC MBE certified, built for government hiring timelines."
+ },
+ {
+  "path": "/partners/salesforce",
+  "title": "Salesforce Data Quality & MDM Services | Incept",
+  "h1": "Trusted Customer Data. Across Every Salesforce Cloud.",
+  "words": 920,
+  "height": 8679,
+  "sections": 9,
+  "placeholders": [
+   "[EVERY ACCELERATOR INCLUDES]",
+   "[ACCELERATORS]",
+   "[WHY INCEPT]",
+   "[CERTIFIED PRACTITIONERS]",
+   "[INTEGRATION ECOSYSTEM]"
+  ],
+  "emdash": 0,
+  "nums": [],
+  "templateBits": [],
+  "brokenImgs": 0,
+  "noAlt": 5,
+  "hasDgCustom": false,
+  "desc": "Informatica-powered data quality and MDM for Salesforce. Agentforce data readiness, cross-cloud customer data and ready-to-deploy accelerators."
+ },
+ {
+  "path": "/partners/databricks",
+  "title": "Databricks Unity Catalog & Lakehouse Governance | Incept",
+  "h1": "A Lakehouse Without Governance Is Just a Lake.",
+  "words": 2122,
+  "height": 14927,
+  "sections": 12,
+  "placeholders": [
+   "[SERVICES]",
+   "[GOVERNED DATA DELIVERY]",
+   "[INCEPT ACCELERATOR]",
+   "[WHY INCEPT]",
+   "[PROVEN AT SCALE]"
+  ],
+  "emdash": 0,
+  "nums": [],
+  "templateBits": [
+   "Lifecycle"
+  ],
+  "brokenImgs": 0,
+  "noAlt": 13,
+  "hasDgCustom": false,
+  "desc": "Unity Catalog implementation, lakehouse governance and AI-powered data quality on Databricks, with Microsoft 365 steward workflows and governed access."
+ },
+ {
+  "path": "/partners/snowflake",
+  "title": "Snowflake Implementation & Data Governance | Incept",
+  "h1": "Snowflake Gives You Speed. Incept Gives You Trust.",
+  "words": 1573,
+  "height": 11223,
+  "sections": 9,
+  "placeholders": [
+   "[SERVICES]",
+   "[GOVERNED DATA DELIVERY]",
+   "[INCEPT ACCELERATOR]",
+   "[WHY INCEPT]",
+   "[CERTIFIED PRACTITIONERS]"
+  ],
+  "emdash": 0,
+  "nums": [],
+  "templateBits": [
+   "Lifecycle"
+  ],
+  "brokenImgs": 0,
+  "noAlt": 7,
+  "hasDgCustom": false,
+  "desc": "Snowflake implementation, governance and AI-powered data quality. Cortex-integrated DQ agents, governed access lifecycle and warehouse cost optimization."
+ },
+ {
+  "path": "/partners/claude",
+  "title": "Claude Partner Network: Governed AI Agents | Incept",
+  "h1": "Claude Runs the Agents. Incept Runs the Governance.",
+  "words": 950,
+  "height": 9484,
+  "sections": 10,
+  "placeholders": [
+   "[THE PARTNERSHIP]",
+   "[MODEL SELECTION]",
+   "[THE ENGINEERING STANDARD]",
+   "[THE AGENT SUITE]",
+   "[LIFE SCIENCES CLIENT]"
+  ],
+  "emdash": 0,
+  "nums": [],
+  "templateBits": [],
+  "brokenImgs": 0,
+  "noAlt": 13,
+  "hasDgCustom": false,
+  "desc": "Incept is a Services Partner in the Claude Partner Network, building governance, data quality and classification agents inside enterprise data stacks."
+ },
+ {
+  "path": "/incept-navigator-tool-evaluation",
+  "title": "Incept Navigator: Data Tool Selection Service",
+  "h1": "Stop Guessing. Start Knowing Which Data Tool Is Right.\nWith Incept Navigator.",
+  "words": 974,
+  "height": 8462,
+  "sections": 9,
+  "placeholders": [
+   "[GOVERNED DATA DELIVERY]",
+   "[EXPERT-LED]",
+   "[CONSULTANT REVIEWED]",
+   "[NAVIGATOR IN ACTION]",
+   "[WHY NAVIGATOR]"
+  ],
+  "emdash": 0,
+  "nums": [],
+  "templateBits": [
+   "Lifecycle"
+  ],
+  "brokenImgs": 0,
+  "noAlt": 21,
+  "hasDgCustom": false,
+  "desc": "AI-powered data tool evaluation. We assess your stack, score vendors against your real use cases, and deliver ranked recommendations and an RFP, not a quadrant."
+ },
+ {
+  "path": "/agents",
+  "title": "Data Management Agents | Incept Data Solutions",
+  "h1": "We build the agents that do your data management work.",
+  "words": 1820,
+  "height": 11618,
+  "sections": 13,
+  "placeholders": [
+   "[DATA MANAGEMENT AGENTS]",
+   "[WHAT WE BUILD]",
+   "[ONE LEVEL DEEPER]",
+   "[FROM THE PILOT]",
+   "[WHAT IT BUYS]"
+  ],
+  "emdash": 0,
+  "nums": [],
+  "templateBits": [],
+  "brokenImgs": 0,
+  "noAlt": 2,
+  "hasDgCustom": false,
+  "desc": "Incept builds data management AI agents that run inside your own environment: thirty-six across eight data disciplines, nine of them in production."
+ },
+ {
+  "path": "/platforms",
+  "title": "Platforms the Agents Run On | Incept Data Solutions",
+  "h1": "Your agents, on your platforms.",
+  "words": 450,
+  "height": 4110,
+  "sections": 4,
+  "placeholders": [
+   "[WHERE THE AGENTS RUN]"
+  ],
+  "emdash": 0,
+  "nums": [],
+  "templateBits": [],
+  "brokenImgs": 0,
+  "noAlt": 0,
+  "hasDgCustom": false,
+  "desc": "Incept agents run where your data already lives and register results to the catalog you already use. See all 55 platforms across eight categories."
+ },
+ {
+  "path": "/partners/collibra",
+  "title": "Collibra Implementation & Data Governance | Incept",
+  "h1": "Collibra Organizes Your Data.\nIncept Makes It Work.",
+  "words": 709,
+  "height": 8381,
+  "sections": 8,
+  "placeholders": [
+   "[HIGHLIGHTS]",
+   "[SERVICES]",
+   "[FEDERAL PROOF POINT]",
+   "[WHY INCEPT FOR COLLIBRA]",
+   "[INSIGHTS AND RESOURCES]"
+  ],
+  "emdash": 0,
+  "nums": [
+   "30+\nCollibra"
+  ],
+  "templateBits": [],
+  "brokenImgs": 0,
+  "noAlt": 14,
+  "hasDgCustom": false,
+  "desc": "Incept implements, operates, and scales Collibra data governance and data catalog programs for federal and commercial organizations."
+ },
+ {
+  "path": "/lp/free-5-day-discovery",
+  "title": "Free 5-Day Discovery",
+  "h1": "Is your data AI-ready? Know in five business days.",
+  "words": 518,
+  "height": 5878,
+  "sections": 9,
+  "placeholders": [
+   "[WHAT YOU WALK AWAY WITH]",
+   "[THE PROBLEM]",
+   "[PROOF]",
+   "[HOW IT WORKS]",
+   "[BOOK YOUR DISCOVERY]"
+  ],
+  "emdash": 0,
+  "nums": [
+   "195+ Informatica",
+   "195+\nInformatica"
+  ],
+  "templateBits": [],
+  "brokenImgs": 0,
+  "noAlt": 16,
+  "hasDgCustom": false,
+  "desc": "Is your data AI-ready? Get a free 5-Day Discovery from an Informatica Platinum Partner: a governance maturity scorecard, peer benchmark and prioritized roadmap."
+ },
+ {
+  "path": "/government/recruitment-process-outsourcing",
+  "title": "RPO for Government Contractors | Incept Data Solutions",
+  "h1": "Recruitment Process Outsourcing (RPO) for Government Contractors",
+  "words": 1231,
+  "height": 12324,
+  "sections": 12,
+  "placeholders": [
+   "[WHY INCEPT]",
+   "[ENGAGEMENT MODELS]",
+   "[PROCESS]",
+   "[ROLES]",
+   "[PROOF]"
+  ],
+  "emdash": 0,
+  "nums": [],
+  "templateBits": [],
+  "brokenImgs": 0,
+  "noAlt": 15,
+  "hasDgCustom": false,
+  "desc": "RPO for government contractors. Cleared and non-cleared IT recruiting, proposal staffing, and a flat monthly fee with no placement fees."
+ }
+]

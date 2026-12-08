@@ -1,0 +1,262 @@
+<html><head><meta name=viewport content="width=device-width"><link href="https://fonts.googleapis.com/css2?family=Funnel+Sans:wght@400;500&family=Geist+Mono:wght@500&display=swap" rel=stylesheet><style>body{margin:0}</style><style>
+/* Arizona contract landing page */
+body{background:#15150f}
+.az{font-family:'Funnel Sans',Arial,sans-serif;color:#f1efe6;-webkit-font-smoothing:antialiased}
+.az *{box-sizing:border-box}
+.az-wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+.az-sec{padding:96px 0;background:#15150f}
+.az-sec.alt{background:#1b1a14}
+.az-eb{font-family:'Geist Mono','Trebuchet MS',monospace;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#c9966a;margin:0 0 16px}
+.az h1{font-size:clamp(36px,4.4vw,58px);line-height:1.06;font-weight:400;letter-spacing:-.02em;margin:0 0 22px;max-width:20ch}
+.az h2{font-size:clamp(30px,3.2vw,44px);line-height:1.1;font-weight:400;letter-spacing:-.015em;margin:0 0 16px;max-width:24ch}
+.az h3{font-size:21px;line-height:1.25;font-weight:500;margin:0 0 8px}
+.az p{margin:0;color:#cfcabb;font-size:17px;line-height:1.55}
+.az .lede{font-size:19px;max-width:56ch;color:#e2ddcf}
+.az a{color:inherit}
+.az-btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.az-btn{display:inline-flex;align-items:center;justify-content:center;height:54px;padding:0 30px;border-radius:6px;font:500 13px/1 'Geist Mono','Trebuchet MS',monospace;text-transform:uppercase;letter-spacing:.04em;text-decoration:none;background:#c9966a;color:#15150f!important;border:0;cursor:pointer}
+.az-btn:hover{filter:brightness(1.08)}
+.az-btn.ghost{background:transparent;color:#f1efe6!important;border:1px solid rgba(241,239,230,.3)}
+.az-btn.ghost:hover{border-color:#c9966a}
+.az-card{background:#201f19;border:1px solid rgba(241,239,230,.09);border-radius:10px;padding:28px}
+.az-grid{display:grid;gap:16px}
+.az-g2{grid-template-columns:repeat(2,1fr)}.az-g3{grid-template-columns:repeat(3,1fr)}.az-g4{grid-template-columns:repeat(4,1fr)}
+/* top bar */
+.az-top{position:sticky;top:0;z-index:50;background:rgba(21,21,15,.94);backdrop-filter:blur(8px);border-bottom:1px solid rgba(241,239,230,.08)}
+.az-top .az-wrap{display:flex;align-items:center;gap:20px;height:72px}
+.az-top img{height:34px;width:auto;display:block}
+.az-top .tag{font:500 12px/1.2 'Geist Mono',monospace;text-transform:uppercase;letter-spacing:.05em;color:#c9966a;padding:7px 10px;border:1px solid rgba(201,150,106,.4);border-radius:4px}
+.az-top .tel{margin-left:auto;font-size:15px;text-decoration:none;color:#f1efe6}
+.az-top .az-btn{height:42px;padding:0 18px;font-size:12px}
+/* hero */
+.az-hero{padding:88px 0 80px;background:radial-gradient(800px 460px at 88% 10%,rgba(201,150,106,.13),transparent 60%),#15150f}
+.az-badges{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:30px}
+.az-badges img{height:58px;width:auto}
+.az-badges span{font-size:15px;color:#cfcabb;padding-left:18px;border-left:1px solid rgba(241,239,230,.15)}
+.az-note{margin-top:14px!important;font-size:15px!important;color:#b9b2a1!important}
+.az-note b{color:#f1efe6;font-weight:500}
+/* logos */
+.az-logos{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:36px}
+.az-logo{background:#201f19;border:1px solid rgba(241,239,230,.1);border-radius:8px;height:120px;display:flex;align-items:center;justify-content:center;padding:20px 22px}
+.az-logo img{max-height:58px;max-width:100%;width:auto;object-fit:contain;filter:brightness(0) invert(1)}
+.az-logos.gov{grid-template-columns:repeat(5,1fr)}
+.az-logos.gov .az-logo{height:110px}
+.az-logos.gov img{filter:none;max-height:62px}
+.az .az-subh{margin:44px 0 0;font-size:18px;font-weight:400;color:#cfcabb}
+.az-stats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:40px;border-top:1px solid rgba(241,239,230,.1)}
+.az-stats div{padding:22px 20px 0 0}
+.az-stats b{display:block;font:400 30px/1.1 'Geist Mono',monospace;color:#f1efe6;margin-bottom:6px}
+.az-stats span{font-size:15px;color:#b9b2a1}
+/* categories */
+.az-cat .num{font:500 13px 'Geist Mono',monospace;color:#c9966a;display:block;margin-bottom:12px}
+.az-sector h3{color:#f1efe6}
+/* informatica */
+.az-split{display:grid;grid-template-columns:1.3fr .7fr;gap:48px;align-items:center}
+.az-split img{width:100%;max-width:260px;margin-left:auto;display:block}
+/* compliance */
+.az-alert{border:1px solid rgba(201,150,106,.45);background:linear-gradient(135deg,rgba(201,150,106,.12),rgba(201,150,106,.03));border-radius:12px;padding:40px;display:grid;grid-template-columns:auto 1fr;gap:32px;align-items:center}
+.az-date{text-align:center;padding:18px 22px;border-radius:10px;background:#15150f;border:1px solid rgba(201,150,106,.4)}
+.az-date b{display:block;font:400 34px/1 'Geist Mono',monospace;color:#c9966a}
+.az-date span{display:block;margin-top:8px;font:500 12px 'Geist Mono',monospace;text-transform:uppercase;letter-spacing:.05em;color:#cfcabb}
+/* steps */
+.az-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:s}
+.az-step{position:relative;padding-top:62px}
+.az-step:before{counter-increment:s;content:counter(s);position:absolute;top:0;left:0;width:44px;height:44px;border-radius:50%;border:2px solid #c9966a;color:#c9966a;display:grid;place-items:center;font:500 16px 'Geist Mono',monospace}
+/* faq */
+.az-faq{max-width:880px;margin-top:32px}
+.az-faq details{border-top:1px solid rgba(241,239,230,.12);padding:20px 0}
+.az-faq details:last-child{border-bottom:1px solid rgba(241,239,230,.12)}
+.az-faq summary{cursor:pointer;list-style:none;font-size:19px;display:flex;justify-content:space-between;gap:20px}
+.az-faq summary::-webkit-details-marker{display:none}
+.az-faq summary:after{content:'+';color:#c9966a;font:22px 'Geist Mono',monospace}
+.az-faq details[open] summary:after{content:'\2013'}
+.az-faq details p{margin-top:12px;max-width:70ch}
+/* cta + footer */
+.az-cta{text-align:center;padding:100px 0;background:radial-gradient(700px 340px at 50% 0%,rgba(201,150,106,.16),transparent 70%),#1b1a14}
+.az-cta h2{margin:0 auto 10px}.az-cta .az-btns{justify-content:center}
+.az-foot{padding:28px 0;background:#15150f;border-top:1px solid rgba(241,239,230,.08);font-size:14px;color:#8d877a;text-align:center}
+/* contact block (native form styled) */
+.az-contact{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:start}
+.az-person{display:flex;gap:18px;align-items:center;margin-bottom:22px}
+.az-avatar{width:84px;height:84px;border-radius:50%;object-fit:cover;background:#2a2922;border:2px solid rgba(201,150,106,.5);display:grid;place-items:center;font:500 26px 'Geist Mono',monospace;color:#c9966a;flex:none}
+.az-form{background:#201f19;border:1px solid rgba(241,239,230,.09);border-radius:12px;padding:32px}
+.az-form .w-form,.az-form form{margin:0}
+.az-fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.az-fields .full{grid-column:1/-1}
+.az-form label{display:block;font:500 12px 'Geist Mono',monospace;text-transform:uppercase;letter-spacing:.05em;color:#b9b2a1;margin-bottom:6px}
+.az-form input,.az-form select,.az-form textarea{width:100%;background:#15150f;border:1px solid rgba(241,239,230,.16);border-radius:6px;color:#f1efe6;font:16px 'Funnel Sans',Arial,sans-serif;padding:12px 14px;min-height:48px;margin:0}
+.az-form textarea{min-height:110px;resize:vertical}
+.az-form input:focus,.az-form select:focus,.az-form textarea:focus{outline:none;border-color:#c9966a}
+.az-form input[type=submit]{margin-top:18px;width:100%;background:#c9966a;color:#15150f;border:0;font:500 13px 'Geist Mono',monospace;text-transform:uppercase;letter-spacing:.04em;height:54px;cursor:pointer}
+.az-form .w-form-done{background:#2a2922;color:#f1efe6;border-radius:8px;padding:24px}
+.az-form .w-form-fail{background:#3a201b;color:#f1efe6;border-radius:8px}
+.az-under{margin-top:14px!important;font-size:15px!important;text-align:center}
+@media (max-width:991px){.az-g4,.az-steps{grid-template-columns:1fr 1fr}.az-logos{grid-template-columns:repeat(3,1fr)}.az-split,.az-contact{grid-template-columns:1fr}.az-stats{grid-template-columns:1fr 1fr}.az-top .tag{display:none}}
+@media (max-width:640px){.az-sec{padding:68px 0}.az-g2,.az-g3,.az-g4,.az-steps,.az-fields{grid-template-columns:1fr}.az-logos{grid-template-columns:1fr 1fr}.az-alert{grid-template-columns:1fr;padding:26px}.az-top .tel{display:none}.az-top .az-btn{margin-left:auto}.az-btn{width:100%}.az-top .az-btn{width:auto}}
+
+/* native Webflow form section */
+#talk-wrap{background:#1b1a14;padding:96px 24px;font-family:'Funnel Sans',Arial,sans-serif}
+#talk-to-thomas{max-width:1192px;margin:0 auto;display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:start;scroll-margin-top:90px}
+#az-formbox{background:#201f19;border:1px solid rgba(241,239,230,.09);border-radius:12px;padding:32px;margin:0}
+#az-formbox form{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:0}
+#az-formbox form>div:nth-child(n+7),#az-formbox form>input[type=submit]{grid-column:1/-1}
+#az-formbox label{display:block;font:500 12px 'Geist Mono',monospace;text-transform:uppercase;letter-spacing:.05em;color:#b9b2a1;margin:0 0 6px}
+#az-formbox .w-input,#az-formbox .w-select{width:100%;background:#15150f;border:1px solid rgba(241,239,230,.16);border-radius:6px;color:#f1efe6;font:16px 'Funnel Sans',Arial,sans-serif;padding:12px 14px;height:auto;min-height:48px;margin:0}
+#az-formbox textarea.w-input{min-height:110px;resize:vertical}
+#az-formbox .w-input:focus,#az-formbox .w-select:focus{outline:none;border-color:#c9966a}
+#az-formbox .w-button,#az-formbox input[type=submit]{margin-top:6px;width:100%;background:#c9966a;color:#15150f;border:0;border-radius:6px;font:500 13px 'Geist Mono',monospace;text-transform:uppercase;letter-spacing:.04em;height:54px;cursor:pointer}
+#az-formbox .w-form-done{background:#2a2922;color:#f1efe6;border-radius:8px;padding:24px}
+#az-formbox .w-form-fail{background:#3a201b;color:#f1efe6;border-radius:8px}
+#az-formbox .az-under{margin-top:14px;font-size:15px;color:#cfcabb;text-align:center}
+#az-formbox .az-under a{color:#c9966a}
+@media (max-width:991px){#talk-to-thomas{grid-template-columns:1fr}}
+@media (max-width:640px){#talk-wrap{padding:68px 16px}#az-formbox{padding:22px}#az-formbox form{grid-template-columns:1fr}}
+
+/* hero map */
+.az-hero-in{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
+.az-map svg{width:100%;max-width:380px;display:block;margin-left:auto;overflow:visible}
+.az-outline{fill:none;stroke:#c9966a;stroke-width:2.5;stroke-linejoin:round;stroke-dasharray:1500;stroke-dashoffset:1500;animation:azdraw 2.6s ease-out .3s forwards}
+.az-fill{opacity:0;animation:azfade 1s ease 2.2s forwards}
+.az-net path{fill:none;stroke:rgba(201,150,106,.55);stroke-width:1.5;stroke-dasharray:5 6;opacity:0;animation:azfade .8s ease 2.6s forwards,azdash 6s linear 2.6s infinite}
+.az-city circle{fill:#c9966a}
+.az-city .ring{fill:none;stroke:#c9966a;stroke-width:1.5;transform-box:fill-box;transform-origin:center;animation:azping 2.4s ease-out 3s infinite;opacity:0}
+.az-city.c2 .ring{animation-delay:3.6s}.az-city.c3 .ring{animation-delay:4.2s}
+.az-city text{fill:#cfcabb;font:500 12px 'Geist Mono',monospace;letter-spacing:.04em}
+.az-city{opacity:0;animation:azfade .6s ease 2.4s forwards}
+.az-label{fill:#c9966a;font:500 13px 'Geist Mono',monospace;letter-spacing:.3em;opacity:0;animation:azfade .8s ease 2.8s forwards}
+@keyframes azdraw{to{stroke-dashoffset:0}}
+@keyframes azfade{to{opacity:1}}
+@keyframes azdash{to{stroke-dashoffset:-110}}
+@keyframes azping{0%{opacity:.9;transform:scale(1)}100%{opacity:0;transform:scale(4)}}
+@media (prefers-reduced-motion:reduce){.az-map *{animation:none!important;opacity:1!important;stroke-dashoffset:0!important}}
+/* services */
+a.az-svc{text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:8px;transition:border-color .2s,transform .2s}
+a.az-svc:hover{border-color:#c9966a;transform:translateY(-2px)}
+.az-svc p{font-size:15px!important}
+.az-svc .more{margin-top:auto;padding-top:10px;font:500 12px 'Geist Mono',monospace;text-transform:uppercase;letter-spacing:.05em;color:#c9966a}
+@media (max-width:991px){.az-hero-in{grid-template-columns:1fr}.az-map svg{max-width:260px;margin:10px auto 0}.az-logos.gov{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:640px){.az-logos.gov{grid-template-columns:1fr 1fr}.az-logo{height:96px}}
+</style>
+<style>.az .az-kicker{margin-bottom:20px}
+.az .az-h1{font-size:clamp(40px,5.2vw,70px);line-height:1.04;max-width:15ch;margin-bottom:24px}
+.az-badges img{height:76px!important}
+.az-badges span{display:flex;flex-direction:column;gap:2px;font-size:15px;color:#b9b2a1}
+.az-badges span b{color:#f1efe6;font-weight:500;font-size:16px}
+@media (max-width:640px){.az .az-h1{font-size:40px}.az-hero{padding:56px 0 56px!important}.az-badges img{height:64px!important}}
+</style></head><body><div class="az">
+<header class="az-top"><div class="az-wrap">
+<img src="https://cdn.prod.website-files.com/6a95954e6e1fdd0ca43e857d/6a95954e6e1fdd0ca43e86fe_Best_Incept_Logo-%5BConverted%5D-(4).png" alt="Incept Data Solutions">
+<span class="tag">Approved Arizona Contract Vendor</span>
+<a class="tel" href="tel:+18044636332">(804) 463-6332</a>
+<a class="az-btn" href="#talk-to-thomas">Book your discovery call</a>
+</div></header>
+
+<section class="az-hero"><div class="az-wrap">
+<div class="az-hero-in"><div>
+<p class="az-eb az-kicker">Approved Arizona contract vendor</p>
+<h1 class="az-h1">Data, analytics and AI for Arizona public agencies.</h1>
+<p class="lede">We're an approved vendor in four data and AI categories under the State of Arizona contract, so your agency can work with us through a contract you already have.</p>
+<div class="az-badges"><img src="https://cdn.prod.website-files.com/6a95954e6e1fdd0ca43e857d/6a95954e6e1fdd0ca43e8ae1_partner-badge-platinum-(1).png" alt="Informatica Platinum Partner"><span><b>Informatica Platinum Partner</b>Trusted by Fortune 500 companies</span></div>
+<div class="az-btns"><a class="az-btn" href="#talk-to-thomas">Book your discovery call</a><a class="az-btn ghost" href="tel:+18044636332">Call (804) 463-6332</a></div>
+<p class="az-note">Talk directly with our <b>Arizona team</b>.</p>
+</div><div class="az-map" aria-hidden="true"><svg viewBox="0 0 370 430">
+<defs><pattern id="azdots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="rgba(201,150,106,.28)"/></pattern><clipPath id="azclip"><path d="M59.4 13.5 L349.9 13.5 L349.9 410.4 L232.5 410.4 L15.2 329.2 L20.5 313.1 L35.0 304.7 L31.5 291.4 L21.0 264.8 L32.1 245.2 L31.5 223.5 L37.3 217.9 L54.7 204.6 L40.8 191.3 L35.0 173.8 L25.7 162.6 L29.2 147.9 L24.5 140.9 L29.2 125.5 L22.8 118.5 L21.0 96.8 L19.9 78.6 L40.8 73.0 L57.6 75.8 L59.4 69.5 Z"/></clipPath></defs>
+<rect width="370" height="430" fill="url(#azdots)" clip-path="url(#azclip)" class="az-fill"/>
+<path class="az-outline" d="M59.4 13.5 L349.9 13.5 L349.9 410.4 L232.5 410.4 L15.2 329.2 L20.5 313.1 L35.0 304.7 L31.5 291.4 L21.0 264.8 L32.1 245.2 L31.5 223.5 L37.3 217.9 L54.7 204.6 L40.8 191.3 L35.0 173.8 L25.7 162.6 L29.2 147.9 L24.5 140.9 L29.2 125.5 L22.8 118.5 L21.0 96.8 L19.9 78.6 L40.8 73.0 L57.6 75.8 L59.4 69.5 Z"/>
+<g class="az-net"><path d="M198.8 139.5 L174.4 262 L238.3 348.1"/></g>
+<g class="az-city"><circle cx="198.8" cy="139.5" r="5"/><circle class="ring" cx="198.8" cy="139.5" r="5"/><text x="212" y="135">Flagstaff</text></g>
+<g class="az-city c2"><circle cx="174.4" cy="262" r="6"/><circle class="ring" cx="174.4" cy="262" r="6"/><text x="188" y="258">Phoenix</text></g>
+<g class="az-city c3"><circle cx="238.3" cy="348.1" r="5"/><circle class="ring" cx="238.3" cy="348.1" r="5"/><text x="252" y="344">Tucson</text></g>
+<text class="az-label" x="300" y="44" text-anchor="end">ARIZONA</text>
+</svg></div></div>
+</div></section>
+
+<section class="az-sec alt"><div class="az-wrap">
+<p class="az-eb">Client proof</p>
+<h2>Trusted by Fortune 500 companies</h2>
+<div class="az-logos">
+<div class="az-logo"><img src="https://cdn.prod.website-files.com/6a95954e6e1fdd0ca43e857d/6a95954e6e1fdd0ca43e89d6_sanofi.png" alt="Sanofi"></div>
+<div class="az-logo"><img src="https://cdn.prod.website-files.com/6a95954e6e1fdd0ca43e857d/6abe9e9ff5b09f322949dabe_Regeneron_logo.png" alt="Regeneron"></div>
+<div class="az-logo"><img src="https://cdn.prod.website-files.com/6a95954e6e1fdd0ca43e857d/6a95954e6e1fdd0ca43e89d5_opella.png" alt="Opella"></div>
+<div class="az-logo"><img src="https://cdn.prod.website-files.com/6a95954e6e1fdd0ca43e857d/6a95954e6e1fdd0ca43e89d2_Dominion_Energy_logo.png" alt="Dominion Energy"></div>
+<div class="az-logo"><img src="https://cdn.prod.website-files.com/6a95954e6e1fdd0ca43e857d/6abea0761a45d5552257a58b_Teradyne.png" alt="Teradyne"></div>
+<div class="az-logo"><img src="https://cdn.prod.website-files.com/6a95954e6e1fdd0ca43e857d/6a95954e6e1fdd0ca43e8a7c_SAICAsset%201.png" alt="SAIC"></div>
+</div>
+<h3 class="az-subh">And by public agencies across the country</h3>
+<div class="az-logos gov">
+<div class="az-logo"><img src="https://cdn.prod.website-files.com/6a95954e6e1fdd0ca43e857d/6a95954e6e1fdd0ca43e8a2f_USCIS.png" alt="USCIS"></div>
+<div class="az-logo"><img src="https://cdn.prod.website-files.com/6a95954e6e1fdd0ca43e857d/6abd45f3ec76c56b44882486_OMES-logo-white-horiz-RGB.png" alt="Oklahoma OMES"></div>
+<div class="az-logo"><img src="https://cdn.prod.website-files.com/6a95954e6e1fdd0ca43e857d/6acf6b9d73a569eae769d7a8_ncdit-logo-white.png" alt="NCDIT"></div>
+<div class="az-logo"><img src="https://cdn.prod.website-files.com/6a95954e6e1fdd0ca43e857d/6a95954e6e1fdd0ca43e8add_dsslogo-(1)%201.png" alt="South Dakota DSS"></div>
+<div class="az-logo"><img src="https://cdn.prod.website-files.com/6a95954e6e1fdd0ca43e857d/6a95954e6e1fdd0ca43e8a30_Virginia-Beach_idxokWUK1i_0.png" alt="City of Virginia Beach"></div>
+<div class="az-logo"><img src="https://cdn.prod.website-files.com/6a95954e6e1fdd0ca43e857d/6a95954e6e1fdd0ca43e8a31_Document.png" alt="City of Suffolk"></div>
+<div class="az-logo"><img src="https://cdn.prod.website-files.com/6a95954e6e1fdd0ca43e857d/6abd45f78c1d2b2e5b03468e_GCSLogo2021%201.png" alt="Greenville County Schools"></div>
+<div class="az-logo"><img src="https://cdn.prod.website-files.com/6a95954e6e1fdd0ca43e857d/6abd45fdc500dee44001c78b_00DistrictDemoLogo-(3).png" alt="Broward County Public Schools"></div>
+<div class="az-logo"><img src="https://cdn.prod.website-files.com/6a95954e6e1fdd0ca43e857d/6afc625d47c48a59370e1369_fl-dms-logo-white.png" alt="Florida DMS"></div>
+<div class="az-logo"><img src="https://cdn.prod.website-files.com/6a95954e6e1fdd0ca43e857d/6abd45fbcd450395156208cc_WVDOT_Logo.png" alt="West Virginia DOT"></div>
+</div>
+<div class="az-stats"><div><b>510+</b><span>Governance projects delivered</span></div><div><b>179+</b><span>Data specialists</span></div><div><b>175</b><span>Informatica certifications</span></div><div><b>2014</b><span>Delivering since</span></div></div>
+</div></section>
+
+<section class="az-sec"><div class="az-wrap">
+<p class="az-eb">What you can buy under the contract</p>
+<h2>Four awarded categories. One contract.</h2>
+<p class="lede">Scope work in any category Incept was awarded under the Arizona contract.</p>
+<div class="az-grid az-g2" style="margin-top:36px">
+<div class="az-card az-cat"><span class="num">01</span><h3>Data Management &amp; Governance</h3><p>Policies, data quality, master data and stewardship, so your data can be trusted and audited.</p></div>
+<div class="az-card az-cat"><span class="num">02</span><h3>Data Solution Consulting, Architecture, Support &amp; Development</h3><p>Modern data platforms, integration and migration, designed and run by our team.</p></div>
+<div class="az-card az-cat"><span class="num">03</span><h3>Data Science, BI &amp; Analytics</h3><p>Dashboards, reporting and analytics that turn agency data into decisions.</p></div>
+<div class="az-card az-cat"><span class="num">04</span><h3>AI &amp; GenAI Consulting, Architecture, Support &amp; Development</h3><p>Practical AI use cases built on governed, reliable data.</p></div>
+</div>
+<div class="az-btns"><a class="az-btn" href="#talk-to-thomas">Discuss your project</a></div>
+</div></section>
+
+<section class="az-sec alt"><div class="az-wrap">
+<p class="az-eb">Our services</p>
+<h2>Everything your agency's data program needs.</h2>
+<p class="lede">All available to scope under the contract categories above.</p>
+<div class="az-grid az-g4 az-svcs" style="margin-top:36px">
+<a class="az-card az-svc" href="/data-governance"><h3>Data Governance</h3><p>Operating models, owners, stewardship and decision rights that people actually use.</p><span class="more">Learn more &rarr;</span></a>
+<a class="az-card az-svc" href="/data-quality"><h3>Data Quality</h3><p>Rules, scorecards and monitoring so issues are caught and fixed at the source.</p><span class="more">Learn more &rarr;</span></a>
+<a class="az-card az-svc" href="/master-data-management-mdm"><h3>Master Data Management</h3><p>One trusted record for residents, students, vendors and assets across systems.</p><span class="more">Learn more &rarr;</span></a>
+<a class="az-card az-svc" href="/metadata-management"><h3>Metadata Management</h3><p>A catalog, glossary and lineage so teams can find and trust their data.</p><span class="more">Learn more &rarr;</span></a>
+<a class="az-card az-svc" href="/data-privacy-and-compliance"><h3>Data Privacy &amp; Compliance</h3><p>Classification, access and retention controls that stand up to an audit.</p><span class="more">Learn more &rarr;</span></a>
+<a class="az-card az-svc" href="/ai-governance"><h3>AI Governance</h3><p>Policies and controls for using AI safely on agency data.</p><span class="more">Learn more &rarr;</span></a>
+<a class="az-card az-svc" href="/data-architecture-integration"><h3>Data Architecture &amp; Integration</h3><p>Modern platforms, integration and migration off legacy systems.</p><span class="more">Learn more &rarr;</span></a>
+<a class="az-card az-svc" href="/data-strategy-consulting"><h3>Data Strategy Consulting</h3><p>A clear roadmap from where your data is today to where it needs to be.</p><span class="more">Learn more &rarr;</span></a>
+<a class="az-card az-svc" href="/ai-and-data-engineering"><h3>AI &amp; Data Engineering</h3><p>Pipelines, analytics and AI use cases built on governed data.</p><span class="more">Learn more &rarr;</span></a>
+<a class="az-card az-svc" href="/managed-services"><h3>Managed Services</h3><p>We run and support your data programs after go-live.</p><span class="more">Learn more &rarr;</span></a>
+<a class="az-card az-svc" href="/staff-augmentation"><h3>Staff Augmentation</h3><p>Certified data specialists who join your team quickly.</p><span class="more">Learn more &rarr;</span></a>
+<a class="az-card az-svc" href="/training-and-enablement"><h3>Training &amp; Enablement</h3><p>Hands-on training so your staff can run it themselves.</p><span class="more">Learn more &rarr;</span></a>
+</div>
+</div></section>
+<section class="az-sec"><div class="az-wrap">
+<p class="az-eb">Who we serve in Arizona</p>
+<h2>Built for Arizona's public institutions</h2>
+<div class="az-grid az-g3" style="margin-top:36px">
+<div class="az-card az-sector"><h3>Higher Education</h3><p>Student, research and financial data, unified and governed.</p></div>
+<div class="az-card az-sector"><h3>Healthcare</h3><p>Accurate, compliant data across clinical and operational systems.</p></div>
+<div class="az-card az-sector"><h3>Cities &amp; Towns</h3><p>Cleaner data behind resident services, permits, finance and reporting.</p></div>
+</div>
+</div></section>
+
+<section class="az-sec alt"><div class="az-wrap az-split">
+<div><p class="az-eb">Informatica</p><h2>Informatica Platinum Partner</h2>
+<p class="lede">Is your agency running Informatica, or thinking about it? Our Informatica team implements it, migrates you onto it and gets more out of it, covering data quality, master data, integration and cloud modernization.</p>
+<div class="az-btns"><a class="az-btn" href="#talk-to-thomas">Talk to an Informatica expert</a></div></div>
+<img src="https://cdn.prod.website-files.com/6a95954e6e1fdd0ca43e857d/6a95954e6e1fdd0ca43e8ae1_partner-badge-platinum-(1).png" alt="Informatica Platinum Partner badge">
+</div></section>
+
+
+
+<section class="az-sec"><div class="az-wrap">
+<p class="az-eb">How it works</p>
+<h2>Three steps from first call to delivery.</h2>
+<div class="az-steps" style="margin-top:40px">
+<div class="az-step"><h3>Book a discovery call</h3><p>Tell us about your agency's data goals.</p></div>
+<div class="az-step"><h3>Scope it under the contract</h3><p>We match your needs to the right awarded category.</p></div>
+<div class="az-step"><h3>Deliver</h3><p>Our team builds it, supports it and makes sure it sticks.</p></div>
+</div>
+</div></section>
+</div>
+</body></html>

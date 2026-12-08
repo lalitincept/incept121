@@ -1,0 +1,160 @@
+<html><head><link href="https://fonts.googleapis.com/css2?family=Funnel+Sans:wght@400;500&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Data Governance page rebuild: shared styles for the custom sections. */
+.dg{font-family:'Funnel Sans',Arial,sans-serif;color:#f1efe6;-webkit-font-smoothing:antialiased}
+.dg *{box-sizing:border-box}
+.dg-wrap{max-width:1318px;margin:0 auto;padding:0 24px}
+.dg-sec{padding:104px 0;background:#15150f}
+.dg-sec.alt{background:#1b1a14}
+.dg-eb{font-family:'Geist Mono','Trebuchet MS',monospace;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#c9966a;margin:0 0 18px}
+.dg h1{font-size:clamp(40px,5vw,66px);line-height:1.04;font-weight:400;letter-spacing:-.02em;margin:0 0 24px;max-width:15ch}
+.dg h2{font-size:clamp(32px,3.6vw,48px);line-height:1.1;font-weight:400;letter-spacing:-.015em;margin:0 0 18px;max-width:22ch}
+.dg h3{font-size:22px;line-height:1.25;font-weight:500;margin:0 0 10px}
+.dg p{margin:0;color:#cfcabb;font-size:17px;line-height:1.55}
+.dg .lede{font-size:20px;max-width:58ch;color:#e2ddcf}
+.dg-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:52px;flex-wrap:wrap}
+.dg-head p{max-width:46ch}
+.dg-btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px}
+.dg-btn{display:inline-flex;align-items:center;justify-content:center;height:56px;padding:0 34px;border-radius:6px;font-family:'Geist Mono','Trebuchet MS',monospace;font-size:13px;font-weight:500;text-transform:uppercase;letter-spacing:.04em;text-decoration:none;background:#c9966a;color:#15150f;transition:filter .2s}
+.dg-btn:hover{filter:brightness(1.08)}
+.dg-btn.ghost{background:transparent;color:#f1efe6;border:1px solid rgba(241,239,230,.28)}
+.dg-btn.ghost:hover{border-color:#c9966a}
+.dg-grid{display:grid;gap:18px}
+.dg-g2{grid-template-columns:repeat(2,1fr)}.dg-g3{grid-template-columns:repeat(3,1fr)}.dg-g4{grid-template-columns:repeat(4,1fr)}
+.dg-card{background:#201f19;border:1px solid rgba(241,239,230,.09);border-radius:10px;padding:30px;display:flex;flex-direction:column;gap:10px}
+a.dg-card{text-decoration:none;color:inherit;transition:border-color .2s,transform .2s}
+a.dg-card:hover{border-color:#c9966a;transform:translateY(-2px)}
+.dg-card .more{margin-top:auto;padding-top:14px;font-family:'Geist Mono',monospace;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:#c9966a}
+.dg-num{font-family:'Geist Mono',monospace;font-size:13px;color:#c9966a}
+.dg-hero{padding:150px 0 96px;background:radial-gradient(900px 500px at 85% 20%,rgba(201,150,106,.14),transparent 60%),#15150f}
+.dg-hero-in{display:grid;grid-template-columns:1.25fr .85fr;gap:56px;align-items:center}
+.dg-flow{background:#201f19;border:1px solid rgba(241,239,230,.1);border-radius:12px;padding:28px}
+.dg-flow .dg-eb{margin-bottom:20px}
+.dg-step{display:flex;gap:16px;align-items:flex-start;padding:16px 0;border-top:1px solid rgba(241,239,230,.08)}
+.dg-step:first-of-type{border-top:0}
+.dg-dot{flex:none;width:30px;height:30px;border-radius:50%;background:#c9966a;color:#15150f;font-family:'Geist Mono',monospace;font-size:13px;display:grid;place-items:center}
+.dg-step b{display:block;font-weight:500;font-size:17px;margin-bottom:3px}
+.dg-step span{font-size:15px;color:#b9b2a1;line-height:1.45}
+.dg-proof{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:64px;border-top:1px solid rgba(241,239,230,.1)}
+.dg-proof div{padding:24px 24px 0 0}
+.dg-proof b{display:block;font-family:'Geist Mono',monospace;font-weight:400;font-size:30px;color:#f1efe6;margin-bottom:6px}
+.dg-proof span{font-size:15px;color:#b9b2a1}
+.dg-rules{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+.dg .dg-sub{margin:72px 0 26px;font-size:26px;font-weight:400}
+.dg-chips{display:flex;flex-wrap:wrap;gap:12px}
+.dg-chip{padding:14px 20px;border:1px solid rgba(241,239,230,.16);border-radius:999px;font-size:16px;color:#f1efe6;text-decoration:none;background:#201f19}
+a.dg-chip:hover{border-color:#c9966a}
+.dg .dg-clients{margin-top:44px;color:#b9b2a1;font-size:16px}
+.dg-clients strong{color:#f1efe6;font-weight:500}
+.dg-faq{max-width:900px}
+.dg-faq details{border-top:1px solid rgba(241,239,230,.12);padding:22px 0}
+.dg-faq details:last-child{border-bottom:1px solid rgba(241,239,230,.12)}
+.dg-faq summary{cursor:pointer;list-style:none;font-size:20px;display:flex;justify-content:space-between;gap:20px}
+.dg-faq summary::-webkit-details-marker{display:none}
+.dg-faq summary:after{content:'+';color:#c9966a;font-family:'Geist Mono',monospace;font-size:22px}
+.dg-faq details[open] summary:after{content:'–'}
+.dg-faq details p{margin-top:14px;max-width:72ch}
+.dg-faq a,.dg p a{color:#c9966a}
+.dg-cta{text-align:center;padding:110px 0;background:radial-gradient(700px 360px at 50% 0%,rgba(201,150,106,.16),transparent 70%),#1b1a14}
+.dg-cta h2{margin:0 auto 16px}.dg-cta .lede{margin:0 auto}.dg-cta .dg-btns{justify-content:center}
+/* Old hero background and spacing are not used by the rebuilt page. */
+.hero-3{min-height:0!important;padding:0!important;background:#15150f!important}
+@media (max-width:991px){.dg-hero-in{grid-template-columns:1fr}.dg-g4,.dg-rules{grid-template-columns:repeat(2,1fr)}.dg-g3{grid-template-columns:repeat(2,1fr)}.dg-proof{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.dg-sec{padding:72px 0}.dg-hero{padding:120px 0 64px}.dg-g2,.dg-g3,.dg-g4,.dg-rules,.dg-proof{grid-template-columns:1fr}.dg-card{padding:24px}.dg-btn{width:100%}}
+</style>
+</head><body style="margin:0;background:#15150f">
+<section class="dg dg-hero"><div class="dg-wrap"><div class="dg-hero-in"><div>
+<p class="dg-eb">Data Governance Services</p>
+<h1>Data governance that makes decisions, not documents.</h1>
+<p class="lede">We design and run governance programs people actually use: clear owners, working stewardship, a catalog your teams trust, and controls that are ready for AI and audit.</p>
+<div class="dg-btns"><a class="dg-btn" href="/contact-us">Book a call</a><a class="dg-btn ghost" href="/lp/free-5-day-discovery">Free 5-Day Discovery</a></div>
+</div>
+<div class="dg-flow"><p class="dg-eb">How a governance decision should work</p>
+<div class="dg-step"><div class="dg-dot">1</div><div><b>A business question</b><span>Which customer record is the one we report on?</span></div></div>
+<div class="dg-step"><div class="dg-dot">2</div><div><b>The right owner</b><span>Routed to the person with the authority to decide.</span></div></div>
+<div class="dg-step"><div class="dg-dot">3</div><div><b>A recorded decision</b><span>Logged, with the reasoning and who agreed.</span></div></div>
+<div class="dg-step"><div class="dg-dot">4</div><div><b>Visible action</b><span>Catalog, quality rules and access updated the same week.</span></div></div>
+</div></div>
+<div class="dg-proof"><div><b>Platinum</b><span>Informatica partner</span></div><div><b>175+</b><span>Informatica certifications</span></div><div><b>30+</b><span>Collibra implementations</span></div><div><b>2014</b><span>Delivering data governance since</span></div></div>
+</div></section>
+<section class="dg dg-sec alt"><div class="dg-wrap">
+<div class="dg-head"><div><p class="dg-eb">Sound familiar?</p><h2>Governance usually stalls in the same four places.</h2></div><p>If any of these describe your program, the fix is rarely a new tool. It is clearer ownership and decisions that turn into action.</p></div>
+<div class="dg-grid dg-g4">
+<div class="dg-card"><span class="dg-num">01</span><h3>The catalog nobody opens</h3><p>The tool went live, but definitions are thin, ownership is unclear and analysts went back to spreadsheets.</p></div>
+<div class="dg-card"><span class="dg-num">02</span><h3>Committees without decisions</h3><p>Meetings happen and minutes get written, but nothing changes in how data is created or used.</p></div>
+<div class="dg-card"><span class="dg-num">03</span><h3>AI stuck waiting on data</h3><p>Models and agents are ready, but nobody can confirm which data is trusted, sensitive or approved for use.</p></div>
+<div class="dg-card"><span class="dg-num">04</span><h3>Audit and regulatory pressure</h3><p>Auditors ask for lineage, access evidence and retention rules that today live in a few people's heads.</p></div>
+</div></div></section>
+<section class="dg dg-sec"><div class="dg-wrap">
+<div class="dg-head"><div><p class="dg-eb">What we deliver</p><h2>Everything a working governance program needs.</h2></div><p>Take the full program or start with the piece that is hurting most. Each one is delivered by certified specialists, not generalists.</p></div>
+<div class="dg-grid dg-g3">
+<div class="dg-card"><h3>Operating model and roles</h3><p>Councils, owners and stewards sized to your organization, with decision rights and escalation paths written down.</p></div>
+<a class="dg-card" href="/metadata-management"><h3>Catalog, glossary and lineage</h3><p>A catalog people trust: business definitions, ownership and end-to-end lineage on your real systems.</p><span class="more">Metadata management →</span></a>
+<a class="dg-card" href="/data-quality"><h3>Data quality rules and monitoring</h3><p>Rules tied to the data that matters, scorecards owners can act on, and issues routed to the right steward.</p><span class="more">Data quality →</span></a>
+<a class="dg-card" href="/data-privacy-and-compliance"><h3>Policies and standards</h3><p>Classification, access, retention and acceptable use, written so teams can follow them and auditors can check them.</p><span class="more">Privacy and compliance →</span></a>
+<a class="dg-card" href="/ai-governance"><h3>AI governance</h3><p>Controls for which data AI can use, how models and agents are approved, and how decisions are traced back to source.</p><span class="more">AI governance →</span></a>
+<a class="dg-card" href="/managed-services"><h3>Managed governance</h3><p>After go-live we can run stewardship, catalog curation and reporting with your team, so the program keeps moving.</p><span class="more">Managed services →</span></a>
+</div></div></section>
+<section class="dg dg-sec alt" id="playbook"><div class="dg-wrap">
+<div class="dg-head"><div><p class="dg-eb">Our governance playbook</p><h2>Five rules every program we build follows.</h2></div><p>Most governance programs stall because they produce documents instead of decisions. Ours are built around the decisions your business actually needs to make.</p></div>
+<div class="dg-rules">
+<div class="dg-card"><span class="dg-num">01</span><h3>Start with the questions that matter</h3><p>We begin with the business questions your data must answer, then decide what to govern.</p></div>
+<div class="dg-card"><span class="dg-num">02</span><h3>Give governance real decisions</h3><p>Every council meeting has a decision on the agenda. If there is nothing to decide, it is an email.</p></div>
+<div class="dg-card"><span class="dg-num">03</span><h3>Put governance where it already fits</h3><p>We use the committees, budgets and escalation paths you already run before creating new ones.</p></div>
+<div class="dg-card"><span class="dg-num">04</span><h3>Turn every decision into action</h3><p>Decisions become policies, catalog entries, quality rules and owner tasks, so people see change.</p></div>
+<div class="dg-card"><span class="dg-num">05</span><h3>Build momentum in steps</h3><p>One domain and one quick win, then scale. Governance is an ongoing program, not a one-off project.</p></div>
+</div>
+<h3 class="dg-sub">The right structure for your organization</h3>
+<div class="dg-grid dg-g3">
+<div class="dg-card"><h3>Centralized</h3><p>One council with clear authority. Works well early on and in project-driven organizations that need tight control.</p></div>
+<div class="dg-card"><h3>Federated with a center of excellence</h3><p>Domain owners make the decisions. A small central team sets standards, tools and training, and supports them.</p></div>
+<div class="dg-card"><h3>Built on what you already have</h3><p>Data decisions go through committees you already run. The lowest overhead, and it survives reorganizations.</p></div>
+</div>
+<h3 class="dg-sub">Clear roles, not just job titles</h3>
+<div class="dg-grid dg-g4">
+<div class="dg-card"><h3>Executive sponsor</h3><p>Secures funding and time, and backs decisions when they cause friction.</p></div>
+<div class="dg-card"><h3>Governance lead</h3><p>Brings the right decision-makers together, runs the process and keeps the decision log.</p></div>
+<div class="dg-card"><h3>Data owners</h3><p>Senior business leaders accountable for the quality, access and value of a data domain.</p></div>
+<div class="dg-card"><h3>Data stewards</h3><p>Subject matter experts who handle definitions, quality issues and day-to-day questions.</p></div>
+</div>
+<h3 class="dg-sub">How we measure whether it is working</h3>
+<div class="dg-grid dg-g3">
+<div class="dg-card"><h3>Clarity</h3><p>Policies, standards and roles are documented, easy to find and understood.</p></div>
+<div class="dg-card"><h3>Adoption</h3><p>Business and technology teams use the framework in their daily work.</p></div>
+<div class="dg-card"><h3>Integrity</h3><p>Definitions, quality rules and ownership are applied consistently.</p></div>
+<div class="dg-card"><h3>Risk and compliance</h3><p>Privacy, regulatory and ethical risks are caught early, not after an audit.</p></div>
+<div class="dg-card"><h3>Agility</h3><p>The framework keeps up with new platforms, AI use cases and deadlines.</p></div>
+<div class="dg-card"><h3>Measurable value</h3><p>Clear metrics track what governance costs and what it returns.</p></div>
+</div>
+</div></section>
+<section class="dg dg-sec alt"><div class="dg-wrap">
+<div class="dg-head"><div><p class="dg-eb">Platforms</p><h2>Governance on the platform you already own.</h2></div><p>We are platform-agnostic. We implement, rescue and migrate governance programs on all of the major catalogs and data platforms.</p></div>
+<div class="dg-chips">
+<a class="dg-chip" href="/partners/informatica">Informatica CDGC and IDMC</a><a class="dg-chip" href="/partners/collibra">Collibra</a><span class="dg-chip">Alation</span><span class="dg-chip">Microsoft Purview</span><a class="dg-chip" href="/partners/databricks">Databricks Unity Catalog</a><a class="dg-chip" href="/partners/snowflake">Snowflake Horizon</a><span class="dg-chip">AWS Glue and Lake Formation</span><span class="dg-chip">DataHub</span>
+</div>
+<p class="dg-clients">Trusted by data teams at <strong>Sanofi, Regeneron, Opella, Dominion Energy, SAIC</strong> and <strong>U.S. Citizenship and Immigration Services</strong>. <a href="/customers">Read our case studies →</a></p>
+</div></section>
+<section class="dg dg-sec"><div class="dg-wrap">
+<div class="dg-head"><div><p class="dg-eb">How an engagement runs</p><h2>From first call to a program that runs itself.</h2></div></div>
+<div class="dg-grid dg-g4">
+<a class="dg-card" href="/lp/free-5-day-discovery"><span class="dg-num">01</span><h3>Free 5-Day Discovery</h3><p>We assess your governance, data landscape and priorities in your real environment and hand you a prioritized plan.</p><span class="more">Book your Discovery →</span></a>
+<div class="dg-card"><span class="dg-num">02</span><h3>Design</h3><p>Operating model, roles, decision rights and the first policies, agreed with the people who will run them.</p></div>
+<div class="dg-card"><span class="dg-num">03</span><h3>Prove it on one domain</h3><p>Catalog, glossary, ownership and quality rules live for one high-value domain, with change you can measure.</p></div>
+<div class="dg-card"><span class="dg-num">04</span><h3>Scale and run</h3><p>Roll out domain by domain, add AI controls, and keep it running with our managed governance team if you want us to.</p></div>
+</div></div></section>
+<section class="dg dg-sec alt"><div class="dg-wrap">
+<p class="dg-eb">FAQ</p><h2>Data governance questions we hear most.</h2>
+<div class="dg-faq" style="margin-top:40px">
+<details><summary>What is data governance?</summary><p>It is how an organization decides how data is defined, owned, protected and used, and then makes sure those decisions are followed. Good governance is a set of working decisions, not a stack of documents.</p></details>
+<details><summary>How quickly will we see results?</summary><p>Our Discovery takes five business days and ends with a prioritized plan. We then prove the approach on one high-value domain first, so you see working ownership, definitions and quality rules on real data before scaling.</p></details>
+<details><summary>Do we need to buy a new catalog tool?</summary><p>Usually not. We implement on Informatica, Collibra, Alation, Microsoft Purview, Databricks Unity Catalog, Snowflake, AWS and DataHub, and we often start with the platform you already own.</p></details>
+<details><summary>How does data governance support AI?</summary><p>AI needs data that is defined, classified and approved for use. We put those controls in place, including sensitivity classification, lineage and usage policies, and our agents can operate them inside your catalog.</p></details>
+<details><summary>Do you work with government agencies?</summary><p>Yes. Incept is a GSA Schedule holder and supports federal, state and local agencies. See our <a href="/government/data-management">government data management</a> page.</p></details>
+<details><summary>Can you run governance for us after go-live?</summary><p>Yes. Our <a href="/managed-services">managed services</a> team can run stewardship, catalog curation, quality monitoring and reporting alongside your staff.</p></details>
+</div></div></section>
+<section class="dg dg-cta"><div class="dg-wrap">
+<p class="dg-eb">Get started</p><h2>Start with five days, not five months.</h2>
+<p class="lede">Our free 5-Day Discovery shows where your governance stands and exactly what to fix first.</p>
+<div class="dg-btns"><a class="dg-btn" href="/lp/free-5-day-discovery">Book your Discovery</a><a class="dg-btn ghost" href="/contact-us">Talk to our team</a></div>
+</div></section>
+</body></html>
