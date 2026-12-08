@@ -6,15 +6,21 @@ def vid(title,tags,lvl,dur="0:00"):
 hero='''<div class="dg"><section class="dg-hero"><div class="dg-wrap dg-hero-in"><div>
 <p class="dg-eb">Training &amp; Adoption</p>
 <h1>Training that turns governance into daily practice.</h1>
-<p class="lede">Role-based data literacy and governance training for everyone in your organization, from first-time data users to data stewards and platform experts. Built on your own framework, your roles and your tools.</p>
+<p class="lede">Your catalog, quality rules and policies only pay back when people use them. We train every role at every stage, from first-time data users to stewards and platform experts, on your own framework and tools.</p>
 <div class="dg-btns"><a class="dg-btn" href="/contact-us">Build your adoption plan</a><a class="dg-btn ghost" href="#role-map">Find your role's path</a></div>
 </div><div class="hero-vid"><div class="tv-th"><span class="tv-soon">Intro video coming soon</span><span class="tv-play"></span></div></div></div></section></div>'''
 
 gap='''<div class="dg"><section class="dg-sec alt"><div class="dg-wrap"><div class="dg-grid dg-g2" style="gap:56px;align-items:start">
-<div><p class="dg-eb">The adoption gap</p><h2>Most governance programs stall after the training day.</h2></div>
-<div style="display:grid;gap:18px"><p class="lede">A framework can be well designed and still fail at the point of use: when a steward has to resolve a quality issue, an owner has to approve access, or an analyst cannot find the trusted version of a report.</p>
-<p>Adoption is decided in the weeks after training, not in the workshop. We build programs around that: starting from your operating model, your roles and your terminology, and designing learning people use on the job and come back to.</p>
-<p>Because our governance consultants and our training team are one team, the content is accurate about governance and built for how adults actually learn.</p></div>
+<div><p class="dg-eb">Why it pays back</p><h2>The platform is bought. Adoption is where the return is.</h2></div>
+<div style="display:grid;gap:18px"><p class="lede">A framework can be well designed and still fail at the point of use: a steward who cannot resolve a quality issue, an owner who sits on an access request, an analyst who rebuilds a report because they cannot find the trusted one.</p>
+<p>Every one of those moments costs time, trust and the money already spent on governance. Training closes the gap, but only if it is built for each role and continues after go-live. That is what we do, and because our governance consultants and trainers are one team, the content is right about governance and built for how adults learn.</p></div>
+</div>
+<p class="dg-eb" style="margin-top:64px">What each stage gives you</p>
+<div class="dg-grid dg-g4">
+<div class="dg-card"><span class="dg-num">1 / Aware</span><h3>Buy-in</h3><p>People understand why governance exists, so they stop working around it.</p></div>
+<div class="dg-card"><span class="dg-num">2 / Foundational</span><h3>One shared language</h3><p>The same definitions across teams, and fewer meetings about which number is right.</p></div>
+<div class="dg-card"><span class="dg-num">3 / Practitioner</span><h3>Decisions without a bottleneck</h3><p>Owners and stewards act on their own instead of waiting for a central team.</p></div>
+<div class="dg-card"><span class="dg-num">4 / Tool expert</span><h3>Return on the platform</h3><p>The catalog, quality and MDM tools you paid for are used every day, not just at launch.</p></div>
 </div></div></section></div>'''
 
 roles=[
@@ -31,6 +37,7 @@ roles=[
  ("analyst","Analysts and data users","For analysts, report builders and business users who consume data.",
   [("Finding the trusted version","Certified data versus everything else."),("Glossary and certified assets","Reading definitions and lineage before you build."),("Requesting and sharing data","Access requests and data products through the marketplace."),("Search and request in the platform","Informatica Marketplace and catalog search.")]),
 ]
+WHYS={'everyone': 'People stop rebuilding reports and arguing over numbers, and start using the data you already govern.', 'leader': 'Your governance budget turns into decisions made, not documents written, with measures you can report upward.', 'owner': 'Access and quality decisions get made in days instead of stalling in email, with a clear audit trail.', 'steward': 'Stewards fix root causes instead of firefighting, and the catalog stays trusted.', 'custodian': 'Pipelines arrive documented and governed by design, so there is less rework later.', 'analyst': 'Analysts find the certified version the first time, so fewer conflicting numbers reach leadership.'}
 lv=["Aware","Foundational","Practitioner","Tool expert"]
 tabs=''.join(f'<button class="rm-tab" role="tab" aria-selected="{"true" if i==0 else "false"}" data-r="{r[0]}">{r[1]}</button>' for i,r in enumerate(roles))
 panels=''
@@ -40,13 +47,23 @@ for i,(k,name,intro,st) in enumerate(roles):
         if s: cells+=f'<div class="rm-st"><div class="lvl"><i>{j+1}</i>{lv[j]}</div><b>{s[0]}</b><span>{s[1]}</span></div>'
         else: cells+=f'<div class="rm-st na"><div class="lvl"><i>{j+1}</i>{lv[j]}</div><span>Not part of this track. Covered by the platform tracks for stewards, owners and custodians.</span></div>'
     vids=''.join(vid(f'{name}: {st[j][0]}' if st[j] else name,[name],lv[j]) for j in range(3) if st[j])
-    panels+=f'<div class="rm-panel{" on" if i==0 else ""}" data-p="{k}"><p class="rm-intro">{intro}</p><div class="rm-stages">{cells}</div><div class="rm-vids">{vids}</div></div>'
+    panels+=f'<div class="rm-panel{" on" if i==0 else ""}" data-p="{k}"><p class="rm-intro">{intro}</p><p class="rm-why"><b>Why it pays off:</b> {WHYS[k]}</p><div class="rm-stages">{cells}</div><div class="rm-vids">{vids}</div></div>'
 rolemap=f'''<div class="dg"><section class="dg-sec light" id="role-map"><div class="dg-wrap">
 <div class="dg-head"><div><p class="dg-eb">Find your path</p><h2>One program, a clear path for every role.</h2></div><p>Pick a role to see what each stage covers, from first awareness to hands-on platform work. Terminology stays the same across every track.</p></div>
 <div class="rm-tabs" role="tablist">{tabs}</div>{panels}
 <div class="dg-btns" style="margin-top:28px"><a class="dg-btn ghost" href="/video-library">See all training videos</a></div>
 </div></section>
 <script>(function(){{var s=document.currentScript.parentNode;s.querySelectorAll('.rm-tab').forEach(function(b){{b.addEventListener('click',function(){{s.querySelectorAll('.rm-tab').forEach(function(x){{x.setAttribute('aria-selected',x===b?'true':'false')}});s.querySelectorAll('.rm-panel').forEach(function(p){{p.classList.toggle('on',p.getAttribute('data-p')===b.getAttribute('data-r'))}})}})}})}})();</script></div>'''
+
+
+wins=[("Fortune 500 technology integrator","&ldquo;The new, next-generation data strategy has helped to accelerate adoption and increase ROI.&rdquo;","Dr. Justin S. Magruder, PhD","/customers/fortune-500-technology-integrator"),
+("Leading biotech","Enterprise-wide adoption of a data quality service, with 100% data quality visibility across the business.","Data quality as a service","/customers/leading-biotech"),
+("Leading insurance company","Stewards, owners and custodians defined with clear accountability. Decisions made 40% faster.","Governed data access","/customers/leading-insurance-company"),
+("Biotech corporation","One platform and a central glossary, with improved onboarding for business users.","Platform consolidation","/customers/biotech-corporation"),
+("Global biopharmaceutical leader","A self-service data marketplace launched to build a culture of data literacy.","Data marketplace","/customers/global-biopharmaceutical-leader"),
+("Opella, BeOne Medicines, Dominion Energy","Complete persona-based training and adoption programs delivered for Opella and BeOne Medicines. Dominion Energy is in progress now.","Training and adoption programs","/contact-us")]
+wc=''.join(f'<a class="dg-card win" href="{u}"><span class="dg-num">{t}</span><p class="win-q">{q}</p><span class="win-by">{b}</span><span class="more">{"Read the story" if u!="/contact-us" else "Ask us about these programs"} &rarr;</span></a>' for t,q,b,u in wins)
+proofwins=f'''<div class="dg"><section class="dg-sec alt"><div class="dg-wrap"><div class="dg-head"><div><p class="dg-eb">Proof</p><h2>Adoption that shows up in the results.</h2></div><p>Training is part of every program we deliver. These are client results where people taking up governance made the difference.</p></div><div class="dg-grid dg-g3">{wc}</div><div class="dg-btns"><a class="dg-btn" href="/contact-us">Build your adoption plan</a><a class="dg-btn ghost" href="/customers">See all case studies</a></div></div></section></div>'''
 
 deliver=[("Framework and operating model training","Your roles, decision rights, councils, policies and maturity goals, aligned with DAMA-DMBOK knowledge areas."),
 ("Role-based learning tracks","Tracks for leaders, owners, stewards, custodians and data users, each from aware to tool expert."),
@@ -81,8 +98,6 @@ oc=["Faster onboarding across governance roles","Higher platform adoption","More
 proof=f'''<div class="dg"><section class="dg-sec"><div class="dg-wrap"><p class="dg-eb">What changes</p>
 <p class="big-quote">Data owners stop guessing. Stewards stop firefighting. Developers stop reinventing. Business users stop asking where to find things.</p>
 <div class="oc">{''.join(f'<div>{o}</div>' for o in oc)}</div>
-<p class="dg-eb" style="margin-top:64px">Proven in enterprise programs</p><p class="lede">We have delivered complete persona-based training and adoption programs for Opella and BeOne Medicines, and are delivering one for Dominion Energy now.</p>
-<div class="clients"><span>Opella</span><span>BeOne Medicines</span><span>Dominion Energy</span></div>
 </div></section></div>'''
 
 faqs=[("What should a data governance training program include?","Four things: training on your own governance framework and roles; role-based tracks for owners, stewards, custodians and data users; hands-on enablement on the platforms people use daily; and adoption support after go-live. We build all four, from foundational to advanced, measured through knowledge checks and follow-up."),
@@ -99,7 +114,7 @@ fq=''.join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q,a in faq
 faq=f'''<div class="dg"><section class="dg-sec light"><div class="dg-wrap"><p class="dg-eb">FAQ</p><h2>Training questions we hear most.</h2><div class="dg-faq" style="margin-top:40px">{fq}</div></div></section>
 <section class="dg-cta"><div class="dg-wrap"><p class="dg-eb">Get started</p><h2>Give every role the confidence to make governance daily work.</h2><p class="lede">Tell us your roles, platforms and timeline. We will come back with a first adoption plan.</p><div class="dg-btns"><a class="dg-btn" href="/contact-us">Build your adoption plan</a><a class="dg-btn ghost" href="/lp/free-5-day-discovery">Free 5-Day Discovery</a></div></div></section></div>'''
 
-out={"hero":hero,"gap_rolemap":gap+rolemap,"deliver_watch":deliver_html+watch,"how_formats":how+formats,"proof_faq":proof+faq}
+out={"hero":hero,"gap_rolemap":gap+rolemap,"proofwins":proofwins,"deliver_watch":deliver_html+watch,"how_formats":how+formats,"proof_faq":proof+faq}
 for k,v in out.items(): print(k,len(v))
 json.dump(out,open('embeds.json','w'))
 schema={"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a.replace('&amp;','&')}} for q,a in faqs]}
