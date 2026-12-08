@@ -1,0 +1,106 @@
+<html><head><meta name=viewport content="width=device-width"><style>body{margin:0}.dg{font-family:'Funnel Sans',Arial,sans-serif;color:#f1efe6;-webkit-font-smoothing:antialiased}
+.dg *{box-sizing:border-box}
+.dg-wrap{max-width:1318px;margin:0 auto;padding:0 24px}
+.dg-sec{padding:104px 0;background:#15150f}
+.dg-sec.alt{background:#1b1a14}
+.dg .dg-eb{font-family:'Geist Mono','Trebuchet MS',monospace;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#c9966a;margin:0 0 18px}
+.dg h1{font-size:clamp(40px,5vw,66px);line-height:1.04;font-weight:400;letter-spacing:-.02em;margin:0 0 24px;max-width:16ch}
+.dg h2{font-size:clamp(32px,3.6vw,48px);line-height:1.1;font-weight:400;letter-spacing:-.015em;margin:0 0 18px;max-width:22ch}
+.dg h3{font-size:21px;line-height:1.25;font-weight:500;margin:0 0 10px}
+.dg p{margin:0;color:#cfcabb;font-size:17px;line-height:1.55}
+.dg .lede{font-size:20px;max-width:58ch;color:#e2ddcf}
+.dg-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:48px;flex-wrap:wrap}
+.dg-head p{max-width:48ch}
+.dg-btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px}
+.dg-btn{display:inline-flex;align-items:center;justify-content:center;height:56px;padding:0 34px;border-radius:6px;font-family:'Geist Mono','Trebuchet MS',monospace;font-size:13px;font-weight:500;text-transform:uppercase;letter-spacing:.04em;text-decoration:none;background:#c9966a;color:#15150f;transition:filter .2s;border:0;cursor:pointer}
+.dg-btn:hover{filter:brightness(1.08)}
+.dg-btn.ghost{background:transparent;color:#f1efe6;border:1px solid rgba(241,239,230,.28)}
+.dg-grid{display:grid;gap:18px}
+.dg-g2{grid-template-columns:repeat(2,1fr)}.dg-g3{grid-template-columns:repeat(3,1fr)}.dg-g4{grid-template-columns:repeat(4,1fr)}
+.dg-card{background:#201f19;border:1px solid rgba(241,239,230,.09);border-radius:10px;padding:30px;display:flex;flex-direction:column;gap:10px}
+.dg-num{font-family:'Geist Mono',monospace;font-size:13px;color:#c9966a}
+.dg-hero{padding:150px 0 96px;background:radial-gradient(900px 500px at 85% 20%,rgba(201,150,106,.14),transparent 60%),#15150f}
+.dg-hero-in{display:grid;grid-template-columns:1.2fr .9fr;gap:56px;align-items:center}
+.hero-3{min-height:0!important;padding:0!important;background:#15150f!important}
+/* light sections for contrast */
+.dg-sec.light{background:#f3f0e7;color:#15150f}
+.dg-sec.light p{color:#3d3a31}
+.dg-sec.light .lede{color:#2a2822}
+.dg-sec.light .dg-eb{color:#8a5527}
+.dg-sec.light .dg-card{background:#fff;border:1px solid #dcd6c6}
+.dg-sec.light .dg-num{color:#8a5527}
+.dg-sec.light .dg-btn.ghost{color:#15150f;border-color:#15150f}
+/* video card */
+.tv{display:flex;flex-direction:column;border-radius:10px;overflow:hidden;background:#fff;border:1px solid #dcd6c6;text-decoration:none;color:#15150f}
+.dg-sec:not(.light) .tv{background:#201f19;border-color:rgba(241,239,230,.1);color:#f1efe6}
+.tv-th{position:relative;aspect-ratio:16/9;background:linear-gradient(135deg,#2a2720,#15150f);display:grid;place-items:center}
+.tv-play{width:56px;height:56px;border-radius:50%;background:#c9966a;display:grid;place-items:center}
+.tv-play:after{content:'';border-left:16px solid #15150f;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px}
+.tv-soon{position:absolute;top:12px;left:12px;font-family:'Geist Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.05em;background:#15150f;color:#f1efe6;padding:5px 9px;border-radius:4px}
+.tv-dur{position:absolute;bottom:12px;right:12px;font-family:'Geist Mono',monospace;font-size:12px;background:rgba(0,0,0,.7);color:#fff;padding:3px 7px;border-radius:4px}
+.tv-b{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px}
+.tv-b b{font-size:17px;font-weight:500;line-height:1.3}
+.tv-tags{display:flex;flex-wrap:wrap;gap:6px}
+.tv-tag{font-family:'Geist Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.04em;padding:4px 8px;border-radius:4px;background:#15150f;color:#f1efe6}
+.tv-tag.lv{background:#c9966a;color:#15150f}
+.dg-sec:not(.light) .tv-tag{background:#f1efe6;color:#15150f}
+.dg-sec:not(.light) .tv-tag.lv{background:#c9966a}
+/* role map */
+.rm-tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.rm-tab{font-family:'Funnel Sans',Arial,sans-serif;font-size:16px;padding:12px 20px;border-radius:999px;border:1px solid #15150f;background:transparent;color:#15150f;cursor:pointer}
+.rm-tab[aria-selected=true]{background:#15150f;color:#f3f0e7}
+.rm-panel{display:none}.rm-panel.on{display:block}
+.rm-stages{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid #15150f;border-radius:10px;overflow:hidden;background:#fff}
+.rm-st{padding:24px;border-left:1px solid #dcd6c6}
+.rm-st:first-child{border-left:0}
+.rm-st .lvl{font-family:'Geist Mono',monospace;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:#8a5527;margin-bottom:10px;display:flex;gap:8px;align-items:center}
+.rm-st .lvl i{font-style:normal;width:22px;height:22px;border-radius:50%;background:#15150f;color:#f3f0e7;display:grid;place-items:center;font-size:11px}
+.rm-st b{display:block;font-size:17px;font-weight:500;margin-bottom:6px}
+.rm-st span{font-size:15px;color:#3d3a31;line-height:1.45}
+.rm-st.na{background:#f3f0e7}.rm-st.na span{color:#8b8576}
+.rm-vids{margin-top:22px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rm-intro{font-size:18px;color:#2a2822;margin:0 0 18px;max-width:70ch}
+/* steps, lists */
+.dg-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.dg-list{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.dg-list li{padding-left:22px;position:relative;font-size:16px;line-height:1.5;color:inherit}
+.dg-list li:before{content:'';position:absolute;left:0;top:9px;width:8px;height:8px;border-radius:2px;background:#c9966a}
+.fm-table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #15150f;border-radius:10px;overflow:hidden}
+.fm-table th,.fm-table td{text-align:left;padding:16px 18px;border-top:1px solid #dcd6c6;font-size:16px;vertical-align:top}
+.fm-table th{background:#15150f;color:#f3f0e7;font-family:'Geist Mono',monospace;font-size:12px;text-transform:uppercase;letter-spacing:.05em;border-top:0}
+.fm-table td:first-child{font-weight:500;width:38%}
+.kp{display:grid;gap:12px}
+.kp div{background:#fff;border:1px solid #dcd6c6;border-left:4px solid #15150f;border-radius:8px;padding:16px 18px}
+.kp b{display:block;font-size:16px;margin-bottom:4px}.kp span{font-size:15px;color:#3d3a31}
+.oc{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid rgba(241,239,230,.14);margin-top:40px}
+.oc div{padding:22px 22px 22px 0;border-bottom:1px solid rgba(241,239,230,.14);font-size:17px;color:#e2ddcf}
+.dg .big-quote{font-size:clamp(26px,3vw,38px);line-height:1.25;color:#f1efe6;max-width:30ch}
+.clients{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.clients span{padding:14px 22px;border:1px solid rgba(241,239,230,.22);border-radius:8px;font-size:17px;color:#f1efe6}
+.dg-faq{max-width:900px}
+.dg-faq details{border-top:1px solid #cfc8b6;padding:22px 0}
+.dg-faq details:last-child{border-bottom:1px solid #cfc8b6}
+.dg-faq summary{cursor:pointer;list-style:none;font-size:20px;display:flex;justify-content:space-between;gap:20px;color:#15150f}
+.dg-faq summary::-webkit-details-marker{display:none}
+.dg-faq summary:after{content:'+';color:#8a5527;font-family:'Geist Mono',monospace;font-size:22px}
+.dg-faq details[open] summary:after{content:'–'}
+.dg-faq details p{margin-top:14px;max-width:72ch}
+.dg-cta{text-align:center;padding:110px 0;background:radial-gradient(700px 360px at 50% 0%,rgba(201,150,106,.16),transparent 70%),#1b1a14}
+.dg-cta h2{margin:0 auto 16px}.dg-cta .lede{margin:0 auto}.dg-cta .dg-btns{justify-content:center}
+.hero-vid{border-radius:12px;overflow:hidden;border:1px solid rgba(241,239,230,.12)}
+.hero-vid .tv-th{aspect-ratio:16/10}
+@media (max-width:991px){.dg-hero-in{grid-template-columns:1fr}.dg-g4{grid-template-columns:repeat(2,1fr)}.dg-g3,.dg-steps,.rm-vids,.oc{grid-template-columns:repeat(2,1fr)}.rm-stages{grid-template-columns:repeat(2,1fr)}.rm-st:nth-child(3){border-left:0}.rm-st:nth-child(n+3){border-top:1px solid #dcd6c6}}
+@media (max-width:640px){.dg-sec{padding:72px 0}.dg-hero{padding:120px 0 64px}.dg-g2,.dg-g3,.dg-g4,.dg-steps,.rm-vids,.oc,.rm-stages{grid-template-columns:1fr}.rm-st{border-left:0;border-top:1px solid #dcd6c6}.rm-st:first-child{border-top:0}.dg-card{padding:24px}.dg-btn{width:100%}.fm-table td,.fm-table th{padding:12px}}
+.vl-bar{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;margin-bottom:32px;padding:20px;background:#fff;border:1px solid #15150f;border-radius:10px}
+.vl-bar label{display:flex;flex-direction:column;gap:6px;font-family:'Geist Mono',monospace;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:#15150f}
+.vl-bar select{font-family:'Funnel Sans',Arial,sans-serif;font-size:16px;text-transform:none;letter-spacing:0;padding:10px 36px 10px 12px;border:1px solid #15150f;border-radius:6px;background:#fff;color:#15150f;min-width:200px}
+.vl-count{margin-left:auto;font-family:'Geist Mono',monospace;font-size:13px;color:#3d3a31}
+.tv-topic{font-size:14px;color:#6b6556}
+.dg-sec.light .vl-empty{font-size:18px;color:#15150f}
+@media (max-width:640px){.vl-bar select{min-width:0;width:100%}.vl-bar label{flex:1 1 100%}.vl-count{margin-left:0}}</style></head><body><div class="dg"><section class="dg-hero" style="padding-bottom:64px"><div class="dg-wrap"><p class="dg-eb">Resources</p><h1>Training video library.</h1><p class="lede">Short videos on data literacy, governance roles and Informatica tools. Filter by your role, the topic you need and your level.</p><div class="dg-btns"><a class="dg-btn ghost" href="/training-and-enablement">About our training programs</a></div></div></section></div><div class="dg"><section class="dg-sec light" style="padding-top:64px"><div class="dg-wrap">
+<div class="vl-bar"><label>Role<select data-f="role"><option value="">All roles</option><option value="everyone">Everyone</option><option value="leader">Data leaders</option><option value="owner">Data owners</option><option value="steward">Data stewards</option><option value="custodian">Custodians and developers</option><option value="analyst">Analysts and data users</option></select></label><label>Topic<select data-f="topic"><option value="">All topics</option><option value="Data literacy">Data literacy</option><option value="Governance basics">Governance basics</option><option value="Stewardship">Stewardship</option><option value="Data quality">Data quality</option><option value="Metadata and catalog">Metadata and catalog</option><option value="Master data">Master data</option><option value="AI governance">AI governance</option><option value="Informatica CDGC">Informatica CDGC</option><option value="Informatica CDQ">Informatica CDQ</option><option value="Informatica MDM">Informatica MDM</option><option value="Informatica Marketplace">Informatica Marketplace</option></select></label><label>Level<select data-f="level"><option value="">All levels</option><option value="Aware">Aware</option><option value="Foundational">Foundational</option><option value="Practitioner">Practitioner</option><option value="Tool expert">Tool expert</option></select></label><span class="vl-count"></span></div>
+<div class="dg-grid dg-g3 vl-grid"><div class="tv" data-role="everyone" data-topic="Governance basics" data-level="Aware"><div class="tv-th"><span class="tv-soon">Video coming soon</span><span class="tv-play"></span></div><div class="tv-b"><b>What is data governance, in five minutes</b><span class="tv-topic">Governance basics</span><div class="tv-tags"><span class="tv-tag">Everyone</span><span class="tv-tag lv">Aware</span></div></div></div><div class="tv" data-role="everyone" data-topic="Data literacy" data-level="Aware"><div class="tv-th"><span class="tv-soon">Video coming soon</span><span class="tv-play"></span></div><div class="tv-b"><b>Why the same number can differ</b><span class="tv-topic">Data literacy</span><div class="tv-tags"><span class="tv-tag">Everyone</span><span class="tv-tag lv">Aware</span></div></div></div><div class="tv" data-role="everyone" data-topic="Data literacy" data-level="Foundational"><div class="tv-th"><span class="tv-soon">Video coming soon</span><span class="tv-play"></span></div><div class="tv-b"><b>Reading data with confidence</b><span class="tv-topic">Data literacy</span><div class="tv-tags"><span class="tv-tag">Everyone</span><span class="tv-tag lv">Foundational</span></div></div></div><div class="tv" data-role="analyst" data-topic="Metadata and catalog" data-level="Foundational"><div class="tv-th"><span class="tv-soon">Video coming soon</span><span class="tv-play"></span></div><div class="tv-b"><b>Finding certified data in the catalog</b><span class="tv-topic">Metadata and catalog</span><div class="tv-tags"><span class="tv-tag">Analysts and data users</span><span class="tv-tag lv">Foundational</span></div></div></div><div class="tv" data-role="leader" data-topic="Governance basics" data-level="Foundational"><div class="tv-th"><span class="tv-soon">Video coming soon</span><span class="tv-play"></span></div><div class="tv-b"><b>Your governance operating model</b><span class="tv-topic">Governance basics</span><div class="tv-tags"><span class="tv-tag">Data leaders</span><span class="tv-tag lv">Foundational</span></div></div></div><div class="tv" data-role="owner" data-topic="Governance basics" data-level="Foundational"><div class="tv-th"><span class="tv-soon">Video coming soon</span><span class="tv-play"></span></div><div class="tv-b"><b>What a data owner signs off</b><span class="tv-topic">Governance basics</span><div class="tv-tags"><span class="tv-tag">Data owners</span><span class="tv-tag lv">Foundational</span></div></div></div><div class="tv" data-role="owner" data-topic="Informatica CDGC" data-level="Tool expert"><div class="tv-th"><span class="tv-soon">Video coming soon</span><span class="tv-play"></span></div><div class="tv-b"><b>Approving an access request</b><span class="tv-topic">Informatica CDGC</span><div class="tv-tags"><span class="tv-tag">Data owners</span><span class="tv-tag lv">Tool expert</span></div></div></div><div class="tv" data-role="steward" data-topic="Stewardship" data-level="Foundational"><div class="tv-th"><span class="tv-soon">Video coming soon</span><span class="tv-play"></span></div><div class="tv-b"><b>A day in the life of a data steward</b><span class="tv-topic">Stewardship</span><div class="tv-tags"><span class="tv-tag">Data stewards</span><span class="tv-tag lv">Foundational</span></div></div></div><div class="tv" data-role="steward" data-topic="Data quality" data-level="Practitioner"><div class="tv-th"><span class="tv-soon">Video coming soon</span><span class="tv-play"></span></div><div class="tv-b"><b>Writing a data quality rule that holds up</b><span class="tv-topic">Data quality</span><div class="tv-tags"><span class="tv-tag">Data stewards</span><span class="tv-tag lv">Practitioner</span></div></div></div><div class="tv" data-role="steward" data-topic="Informatica CDGC" data-level="Tool expert"><div class="tv-th"><span class="tv-soon">Video coming soon</span><span class="tv-play"></span></div><div class="tv-b"><b>Curating a glossary term in CDGC</b><span class="tv-topic">Informatica CDGC</span><div class="tv-tags"><span class="tv-tag">Data stewards</span><span class="tv-tag lv">Tool expert</span></div></div></div><div class="tv" data-role="custodian" data-topic="Informatica CDQ" data-level="Tool expert"><div class="tv-th"><span class="tv-soon">Video coming soon</span><span class="tv-play"></span></div><div class="tv-b"><b>Building a CDQ rule</b><span class="tv-topic">Informatica CDQ</span><div class="tv-tags"><span class="tv-tag">Custodians and developers</span><span class="tv-tag lv">Tool expert</span></div></div></div><div class="tv" data-role="steward" data-topic="Informatica MDM" data-level="Tool expert"><div class="tv-th"><span class="tv-soon">Video coming soon</span><span class="tv-play"></span></div><div class="tv-b"><b>Match and merge in Informatica MDM</b><span class="tv-topic">Informatica MDM</span><div class="tv-tags"><span class="tv-tag">Data stewards</span><span class="tv-tag lv">Tool expert</span></div></div></div><div class="tv" data-role="custodian" data-topic="Metadata and catalog" data-level="Foundational"><div class="tv-th"><span class="tv-soon">Video coming soon</span><span class="tv-play"></span></div><div class="tv-b"><b>Lineage and metadata standards for engineers</b><span class="tv-topic">Metadata and catalog</span><div class="tv-tags"><span class="tv-tag">Custodians and developers</span><span class="tv-tag lv">Foundational</span></div></div></div><div class="tv" data-role="analyst" data-topic="Informatica Marketplace" data-level="Tool expert"><div class="tv-th"><span class="tv-soon">Video coming soon</span><span class="tv-play"></span></div><div class="tv-b"><b>Requesting data in the Marketplace</b><span class="tv-topic">Informatica Marketplace</span><div class="tv-tags"><span class="tv-tag">Analysts and data users</span><span class="tv-tag lv">Tool expert</span></div></div></div><div class="tv" data-role="leader" data-topic="AI governance" data-level="Practitioner"><div class="tv-th"><span class="tv-soon">Video coming soon</span><span class="tv-play"></span></div><div class="tv-b"><b>Governing AI use cases</b><span class="tv-topic">AI governance</span><div class="tv-tags"><span class="tv-tag">Data leaders</span><span class="tv-tag lv">Practitioner</span></div></div></div></div>
+<p class="vl-empty" style="display:none">No videos match these filters yet. Try another role or level.</p>
+</div></section>
+<section class="dg-cta"><div class="dg-wrap"><p class="dg-eb">Training for your teams</p><h2>Want these built on your own framework and tools?</h2><p class="lede">We create role-based videos, guides and e-learning on your environment and terminology.</p><div class="dg-btns"><a class="dg-btn" href="/contact-us">Talk to our training team</a><a class="dg-btn ghost" href="/training-and-enablement">See how our programs work</a></div></div></section>
+<script>(function(){var r=document.currentScript.parentNode,s=r.querySelectorAll('select'),c=r.querySelectorAll('.vl-grid .tv'),n=r.querySelector('.vl-count'),e=r.querySelector('.vl-empty');function f(){var v={};s.forEach(function(x){v[x.getAttribute('data-f')]=x.value});var k=0;c.forEach(function(d){var ok=(!v.role||d.dataset.role===v.role||d.dataset.role==='everyone'&&v.role==='')&&(!v.topic||d.dataset.topic===v.topic)&&(!v.level||d.dataset.level===v.level);d.style.display=ok?'':'none';if(ok)k++});n.textContent=k+(k===1?' video':' videos');e.style.display=k?'none':'block'}s.forEach(function(x){x.addEventListener('change',f)});var q=new URLSearchParams(location.search);s.forEach(function(x){var p=q.get(x.getAttribute('data-f'));if(p)x.value=p});f()})();</script></div></body></html>
