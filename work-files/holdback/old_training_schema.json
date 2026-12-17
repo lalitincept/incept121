@@ -1,0 +1,45 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "areaServed": {
+    "@type": "Country",
+    "name": "United States"
+  },
+  "audience": {
+    "@type": "BusinessAudience",
+    "audienceType": "Enterprise data and analytics leaders"
+  },
+  "description": "Role-based platform training and data literacy programs that build lasting capability in existing teams, delivered on Informatica, Collibra and Alation.",
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Platform training"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Data literacy curricula"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Role-based enablement paths"
+        }
+      }
+    ],
+    "name": "Training and Enablement"
+  },
+  "name": "Data Literacy Training and Enablement Programs",
+  "provider": {
+    "@id": "https://www.inceptds.com/#organization"
+  },
+  "serviceType": "Data Literacy Training"
+}
